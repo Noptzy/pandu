@@ -1,0 +1,19 @@
+[package]
+name = "pandu-migration"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+integration = ["pandu-testkit/integration"]
+
+[dependencies]
+sea-orm-migration = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+pandu-testkit = { workspace = true }

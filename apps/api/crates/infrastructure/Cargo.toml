@@ -1,0 +1,38 @@
+[package]
+name = "pandu-infrastructure"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+integration = ["pandu-testkit/integration"]
+
+[dependencies]
+argon2 = { workspace = true }
+base64 = { workspace = true }
+calamine = { workspace = true }
+chrono = { workspace = true }
+csv = { workspace = true }
+fred = { workspace = true }
+rand = { workspace = true }
+reqwest = { workspace = true }
+pandu-domain = { workspace = true }
+pandu-application = { workspace = true }
+sea-orm = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+uuid = { workspace = true }
+zip = { workspace = true }
+
+[dev-dependencies]
+pandu-bootstrap = { path = "../bootstrap" }
+pandu-testkit = { workspace = true }
