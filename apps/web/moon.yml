@@ -1,0 +1,84 @@
+$schema: https://moonrepo.dev/schemas/project.json
+layer: application
+language: typescript
+
+tasks:
+  dev:
+    command: vite
+    options:
+      persistent: true
+      runInCI: false
+  build:
+    command: vite build
+    inputs:
+      - src/**/*
+      - public/**/*
+      - index.html
+      - vite.config.ts
+      - tsconfig.json
+    outputs:
+      - dist
+    options:
+      runInCI: true
+  typecheck:
+    command: tsc --noEmit
+    inputs:
+      - src/**/*
+      - e2e/**/*
+      - vite.config.ts
+      - playwright.config.ts
+      - tsconfig.json
+    options:
+      runInCI: true
+  test:
+    command: vitest run
+    inputs:
+      - src/**/*
+      - /apps/api/crates/bootstrap/seed/areas.geojson
+      - /apps/api/crates/testkit/fixtures/default-weights.json
+      - vite.config.ts
+      - tsconfig.json
+    options:
+      runInCI: true
+  storybook:
+    command: storybook dev -p 6006
+    options:
+      persistent: true
+      runInCI: false
+  build-storybook:
+    command: storybook build
+    inputs:
+      - src/**/*
+      - public/**/*
+      - .storybook/**/*
+      - tsconfig.json
+    outputs:
+      - storybook-static
+    options:
+      runInCI: true
+  e2e:
+    command: playwright test
+    inputs:
+      - src/**/*
+      - e2e/**/*
+      - public/**/*
+      - index.html
+      - playwright.config.ts
+      - vite.config.ts
+      - tsconfig.json
+    options:
+      runInCI: false
+  format:
+    command: biome format --write
+    options:
+      runInCI: false
+  fix:
+    command: biome check --write
+    options:
+      runInCI: false
+  check:
+    command: biome ci
+    deps:
+      - typecheck
+    options:
+      runInCI: true

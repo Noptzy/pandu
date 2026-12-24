@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@import "@fontsource-variable/figtree/wght.css";
+@import "./styles/tokens.css";
+@import "./styles/plum.css";
+@import "./styles/base.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant plum (&:where(.plum, .plum *));
+
+@theme inline {
+	--font-sans: var(--font-body);
+	--ease-pandu: var(--ease);
+	--ease-slide: var(--ease-in-out);
+	--ease-drawer: var(--ease-drawer);
+
+	--color-background: var(--background);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-surface-3: var(--surface-3);
+	--color-border: var(--border);
+	--color-border-strong: var(--border-strong);
+	--color-text: var(--text);
+	--color-text-muted: var(--text-muted);
+	--color-text-faint: var(--text-faint);
+	--color-scrim: var(--scrim);
+	--color-scrim-soft: var(--scrim-soft);
+
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-accent-hover: var(--accent-hover);
+	--color-accent-soft: var(--accent-soft);
+	--color-accent-line: var(--accent-line);
+
+	--color-danger: var(--danger);
+	--color-danger-soft: var(--danger-soft);
+	--color-success: var(--success);
+	--color-success-soft: var(--success-soft);
+	--color-warn: var(--warn);
+	--color-warn-soft: var(--warn-soft);
+
+	--color-score-0: var(--score-0);
+	--color-score-1: var(--score-1);
+	--color-score-2: var(--score-2);
+	--color-score-3: var(--score-3);
+	--color-score-4: var(--score-4);
+	--color-score-ink-0: var(--score-ink-0);
+	--color-score-ink-1: var(--score-ink-1);
+	--color-score-ink-2: var(--score-ink-2);
+	--color-score-ink-3: var(--score-ink-3);
+	--color-score-ink-4: var(--score-ink-4);
+
+	--color-cat-kafe: var(--cat-kafe);
+	--color-cat-kafe-line: var(--cat-kafe-line);
+	--color-cat-resto: var(--cat-resto);
+	--color-cat-resto-line: var(--cat-resto-line);
+	--color-cat-kudapan: var(--cat-kudapan);
+	--color-cat-kudapan-line: var(--cat-kudapan-line);
+	--color-gen-ring: var(--gen-ring);
+
+	--color-plum: var(--plum);
+	--color-plum-deep: var(--plum-deep);
+	--color-lilac: var(--lilac);
+	--color-lilac-pale: var(--lilac-pale);
+	--color-cream: var(--cream);
+	--color-night: var(--night);
+	--color-lilac-ink: var(--lilac-ink);
+
+	--radius-sm: var(--radius-sm);
+	--radius-md: var(--radius);
+	--radius-lg: var(--radius-lg);
+	--radius-xl: var(--radius-xl);
+	--radius-leaf: var(--leaf);
+
+	--shadow-sm: var(--shadow-sm);
+	--shadow-md: var(--shadow);
+	--shadow-lg: var(--shadow-lg);
+}
