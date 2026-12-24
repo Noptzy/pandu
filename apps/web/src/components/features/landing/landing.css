@@ -1,0 +1,11 @@
+@layer theme, base, components, utilities;
+
+:root:has([data-landing]) {
+	scroll-padding-top: 88px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	:root:has([data-landing]) {
+		scroll-behavior: smooth;
+	}
+}
