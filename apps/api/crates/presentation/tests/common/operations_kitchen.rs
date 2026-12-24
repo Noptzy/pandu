@@ -1,0 +1,48 @@
+pub const KITCHEN_OPERATIONS: [(&str, &str, &str, &str); 16] = [
+    ("get", "/menu", "listMenu", "menu"),
+    ("post", "/menu", "createMenuItem", "menu"),
+    ("patch", "/menu/{id}", "updateMenuItem", "menu"),
+    ("delete", "/menu/{id}", "deleteMenuItem", "menu"),
+    ("get", "/sales", "listSales", "sales"),
+    ("post", "/sales", "createSale", "sales"),
+    ("delete", "/sales/{id}", "deleteSale", "sales"),
+    ("get", "/sales/duplicates", "listDuplicateSales", "sales"),
+    (
+        "post",
+        "/sales/import/preview",
+        "previewSalesImport",
+        "sales",
+    ),
+    ("post", "/sales/import", "importSales", "sales"),
+    (
+        "get",
+        "/production/weights",
+        "getProductionWeights",
+        "production",
+    ),
+    (
+        "put",
+        "/production/weights",
+        "setProductionWeights",
+        "production",
+    ),
+    (
+        "get",
+        "/production/priority",
+        "getProductionPriority",
+        "production",
+    ),
+    ("get", "/production/plan", "getProductionPlan", "production"),
+    (
+        "post",
+        "/production/plan",
+        "requestProductionPlan",
+        "production",
+    ),
+    (
+        "post",
+        "/sales/duplicates/removal-request",
+        "requestDuplicateRemoval",
+        "sales",
+    ),
+];
