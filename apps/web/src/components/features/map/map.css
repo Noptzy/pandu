@@ -1,0 +1,109 @@
+.maplibregl-map {
+	font: 400 13px var(--font-body);
+}
+
+.maplibregl-map .maplibregl-ctrl.maplibregl-ctrl-attrib {
+	font-size: 11px;
+	background: color-mix(in srgb, var(--surface) 80%, transparent);
+	color: var(--text-muted);
+}
+
+.maplibregl-map .maplibregl-ctrl-attrib a {
+	color: var(--text-muted);
+}
+
+.maplibregl-map .maplibregl-ctrl-group,
+.maplibregl-map .maplibregl-ctrl-group:not(:empty) {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: 10px;
+	box-shadow: var(--shadow-sm);
+	overflow: hidden;
+}
+
+.maplibregl-map .maplibregl-ctrl-group button {
+	width: 34px;
+	height: 34px;
+}
+
+.maplibregl-map .maplibregl-ctrl-group button + button {
+	border-top-color: var(--border);
+}
+
+.dark .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+	filter: invert(1);
+}
+
+.dark .maplibregl-ctrl-attrib-button {
+	filter: invert(1);
+}
+
+.pk-pop .maplibregl-popup-content {
+	background: var(--surface);
+	color: var(--text);
+	border: 1px solid var(--border-strong);
+	border-radius: 10px;
+	box-shadow: var(--shadow);
+	padding: 8px 12px;
+}
+
+.pk-pop .maplibregl-popup-tip {
+	display: none;
+}
+
+.pk-tip b {
+	display: block;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.pk-tip span {
+	display: block;
+	font-size: 12px;
+	color: var(--text-muted);
+}
+
+.pk-ring {
+	width: 26px;
+	height: 26px;
+	display: grid;
+	place-items: center;
+	padding: 0;
+	border-radius: 50%;
+	border: 2px solid var(--accent);
+	background: var(--surface);
+	color: var(--accent);
+	font: 700 12px / 1 var(--font-body);
+	cursor: pointer;
+	box-shadow: 0 2px 6px var(--shade-2);
+	transition: transform 160ms var(--ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.pk-ring:hover {
+		transform: scale(1.12);
+	}
+}
+
+.pk-ring.letter {
+	width: 28px;
+	height: 28px;
+	background: var(--accent);
+	color: var(--accent-fg);
+	border-color: var(--surface);
+	font-size: 13px;
+}
+
+@media (max-width: 900px), (pointer: coarse) {
+	.maplibregl-map .maplibregl-ctrl-group button {
+		width: 44px;
+		height: 44px;
+	}
+
+	.pk-ring::after,
+	.maplibregl-map .maplibregl-ctrl-attrib-button::after {
+		content: "";
+		position: absolute;
+		inset: -11px;
+	}
+}
