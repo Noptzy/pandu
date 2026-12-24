@@ -1,0 +1,194 @@
+name: pandu
+
+x-hardening: &hardening
+  read_only: true
+  tmpfs:
+    - /tmp
+  cap_drop:
+    - ALL
+  security_opt:
+    - no-new-privileges:true
+
+x-api-image: &api-image
+  image: ${PANDU_IMAGE_PREFIX:-pandu}/api:${GIT_SHA:?GIT_SHA is required, run deploy/deploy.sh}
+
+services:
+  edge:
+    image: ${PANDU_IMAGE_PREFIX:-pandu}/edge:${GIT_SHA:?GIT_SHA is required, run deploy/deploy.sh}
+    ports:
+      - "${HTTP_PORT:-80}:8080"
+      - "${HTTPS_PORT:-443}:8443"
+    volumes:
+      - ${TLS_DIR:?TLS_DIR is required, copy deploy/env/production.env.example}:/etc/edge-tls:ro
+      - ${ACME_DIR:?ACME_DIR is required, copy deploy/env/production.env.example}:/var/www/acme:ro
+    depends_on:
+      api:
+        condition: service_healthy
+      web:
+        condition: service_healthy
+    networks:
+      - app
+    restart: unless-stopped
+    ulimits:
+      nofile: 65536
+    <<: *hardening
+
+  web:
+    image: ${PANDU_IMAGE_PREFIX:-pandu}/web:${GIT_SHA:?GIT_SHA is required, run deploy/deploy.sh}
+    networks:
+      - app
+    restart: unless-stopped
+    <<: *hardening
+
+  api:
+    <<: [*api-image, *hardening]
+    environment:
+      PANDU_API_ADDR: 0.0.0.0:8080
+      DATABASE_URL: postgres://pandu_api:${API_DB_PASSWORD:?API_DB_PASSWORD is required, copy deploy/env/production.env.example}@postgres:5432/${POSTGRES_DB:?POSTGRES_DB is required, copy deploy/env/production.env.example}
+      VALKEY_URL: ${VALKEY_URL:?VALKEY_URL is required, copy deploy/env/production.env.example}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      RUST_LOG: ${RUST_LOG:-info}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      valkey:
+        condition: service_healthy
+    networks:
+      - app
+      - data
+    restart: unless-stopped
+    stop_grace_period: 30s
+
+  worker:
+    <<: [*api-image, *hardening]
+    command: ["/usr/local/bin/pandu-worker"]
+    environment:
+      DATABASE_URL: postgres://pandu_worker:${WORKER_DB_PASSWORD:?WORKER_DB_PASSWORD is required, copy deploy/env/production.env.example}@postgres:5432/${POSTGRES_DB}
+      SMTP_URL: ${SMTP_URL:-}
+      EMAIL_API_URL: ${EMAIL_API_URL:-}
+      EMAIL_API_KEY: ${EMAIL_API_KEY:-}
+      EMAIL_ALLOW_PLAIN_SMTP: ${EMAIL_ALLOW_PLAIN_SMTP:-}
+      EMAIL_FROM: ${EMAIL_FROM:?EMAIL_FROM is required, copy deploy/env/production.env.example}
+      RUST_LOG: ${RUST_LOG:-info}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - app
+      - data
+    healthcheck:
+      disable: true
+    restart: unless-stopped
+    stop_grace_period: 30s
+
+  migrate:
+    <<: [*api-image, *hardening]
+    profiles:
+      - jobs
+    command: ["/usr/local/bin/pandu-migration", "up"]
+    environment: &migrator-env
+      DATABASE_URL: postgres://pandu_migrator:${MIGRATOR_DB_PASSWORD:?MIGRATOR_DB_PASSWORD is required, copy deploy/env/production.env.example}@postgres:5432/${POSTGRES_DB}
+      RUST_LOG: ${RUST_LOG:-info}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - data
+    healthcheck:
+      disable: true
+    restart: "no"
+
+  bootstrap:
+    <<: [*api-image, *hardening]
+    profiles:
+      - jobs
+    command: ["/usr/local/bin/pandu-bootstrap"]
+    environment: *migrator-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - data
+    healthcheck:
+      disable: true
+    restart: "no"
+
+  roles:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    profiles:
+      - jobs
+    command: ["psql", "--no-psqlrc", "--set", "ON_ERROR_STOP=1", "--quiet"]
+    environment:
+      PGHOST: postgres
+      PGUSER: ${POSTGRES_USER}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      PGDATABASE: ${POSTGRES_DB}
+      MIGRATOR_DB_PASSWORD: ${MIGRATOR_DB_PASSWORD:?MIGRATOR_DB_PASSWORD is required}
+      API_DB_PASSWORD: ${API_DB_PASSWORD:?API_DB_PASSWORD is required}
+      WORKER_DB_PASSWORD: ${WORKER_DB_PASSWORD:?WORKER_DB_PASSWORD is required}
+      BACKUP_DB_PASSWORD: ${BACKUP_DB_PASSWORD:?BACKUP_DB_PASSWORD is required, copy deploy/env/production.env.example}
+    user: "70:70"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - data
+    restart: "no"
+    <<: *hardening
+
+  postgres:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?POSTGRES_USER is required, copy deploy/env/production.env.example}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required, copy deploy/env/production.env.example}
+      POSTGRES_DB: ${POSTGRES_DB:?POSTGRES_DB is required, copy deploy/env/production.env.example}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - data
+    restart: unless-stopped
+    stop_grace_period: 30s
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 15s
+
+  valkey:
+    image: valkey/valkey:8.1.13-alpine3.25@sha256:bed06242130285d540e3ab29a3a4128b72a05aeef0753d89320d5c1bd9a3998f
+    command:
+      - valkey-server
+      - --requirepass
+      - ${VALKEY_PASSWORD:?VALKEY_PASSWORD is required, copy deploy/env/production.env.example}
+      - --appendonly
+      - "yes"
+      - --save
+      - ""
+      - --maxmemory
+      - 128mb
+      - --maxmemory-policy
+      - noeviction
+    environment:
+      REDISCLI_AUTH: ${VALKEY_PASSWORD}
+    volumes:
+      - valkey-data:/data
+    networks:
+      - data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "[ \"$$(valkey-cli --no-auth-warning ping)\" = PONG ]"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+networks:
+  app:
+    enable_ipv6: true
+  data:
+    internal: true
+
+volumes:
+  postgres-data:
+  valkey-data:
