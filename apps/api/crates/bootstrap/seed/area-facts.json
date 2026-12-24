@@ -1,0 +1,1904 @@
+[
+  {
+    "id": 0,
+    "name": "Sukasari",
+    "population": 79226,
+    "area_km2": 6.26,
+    "counts": {
+      "cafe": 57,
+      "restaurant": 137,
+      "snack": 12
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 37.931,
+          "F": 20.6897,
+          "P": 82.0179,
+          "K": 34.4828,
+          "A": 46.5517,
+          "G": 65.5172
+        },
+        "score": 44,
+        "rank": 23,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 80,
+        "competitors_certain": 58,
+        "potential_customers": 64860,
+        "reasons": [
+          "Daya beli (proxy): 24,2% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,40 per 100 penduduk; individu DTKS 19,7 per 100 penduduk; pekerjaan formal 5,84% (proxy daya beli).",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 4 kampus, 18 kantor, 3 mal, 52 sekolah."
+        ],
+        "risks": [
+          "Persaingan lemah: 58 pesaing terpetakan ditambah 43 yang belum pasti (dihitung setengah) (1,2 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 2 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor.",
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,1% (rata-rata kota 31,5%)."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 37.931,
+          "F": 20.6897,
+          "P": 82.0179,
+          "K": 34.4828,
+          "A": 46.5517,
+          "G": 65.5172
+        },
+        "score": 44,
+        "rank": 25,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 199,
+        "competitors_certain": 141,
+        "potential_customers": 64860,
+        "reasons": [
+          "Daya beli (proxy): 24,2% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,40 per 100 penduduk; individu DTKS 19,7 per 100 penduduk; pekerjaan formal 5,84% (proxy daya beli).",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 4 kampus, 18 kantor, 3 mal, 52 sekolah."
+        ],
+        "risks": [
+          "Persaingan lemah: 141 pesaing terpetakan ditambah 116 yang belum pasti (dihitung setengah) (3,1 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 167 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor.",
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,1% (rata-rata kota 31,5%)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 1,
+    "name": "Coblong",
+    "population": 118834,
+    "area_km2": 7.19,
+    "counts": {
+      "cafe": 223,
+      "restaurant": 475,
+      "snack": 60
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 82.7586,
+          "F": 17.2414,
+          "P": 51.7497,
+          "K": 10.3448,
+          "A": 75.8621,
+          "G": 100
+        },
+        "score": 54,
+        "rank": 12,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 263,
+        "competitors_certain": 223,
+        "potential_customers": 96890,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 20 kampus, 150 kantor, 4 mal, 78 sekolah.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 96.890 orang, lebih banyak dari 83% wilayah lain.",
+          "Aksesibilitas: 63 halte terpetakan, 21,3 km jalan utama, pusat wilayah 199 m dari jalan utama."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,1% (rata-rata kota 31,5%).",
+          "Persaingan lemah: 223 pesaing terpetakan ditambah 80 yang belum pasti (dihitung setengah) (2,7 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 32 PKL kopi/warkop terdaftar (2025), tidak dihitung dalam skor."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 82.7586,
+          "F": 17.2414,
+          "P": 51.7497,
+          "K": 10.3448,
+          "A": 75.8621,
+          "G": 100
+        },
+        "score": 54,
+        "rank": 11,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 560,
+        "competitors_certain": 474,
+        "potential_customers": 96890,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 20 kampus, 150 kantor, 4 mal, 78 sekolah.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 96.890 orang, lebih banyak dari 83% wilayah lain.",
+          "Aksesibilitas: 63 halte terpetakan, 21,3 km jalan utama, pusat wilayah 199 m dari jalan utama."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,1% (rata-rata kota 31,5%).",
+          "Persaingan lemah: 474 pesaing terpetakan ditambah 172 yang belum pasti (dihitung setengah) (5,8 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 466 PKL makanan & minuman terdaftar (2025), tidak dihitung dalam skor."
+        ]
+      }
+    }
+  },
+  {
+    "id": 2,
+    "name": "Babakan Ciparay",
+    "population": 150379,
+    "area_km2": 7.22,
+    "counts": {
+      "cafe": 23,
+      "restaurant": 69,
+      "snack": 3
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 100,
+          "F": 79.3103,
+          "P": 4.3423,
+          "K": 68.9655,
+          "A": 48.2759,
+          "G": 24.1379
+        },
+        "score": 61,
+        "rank": 5,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 59,
+        "competitors_certain": 23,
+        "potential_customers": 120190,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 120.190 orang, lebih banyak dari 100% wilayah lain.",
+          "Kecocokan konsumen: Porsi Usia 15–34 32,1% (rata-rata kota 31,5%).",
+          "Persaingan: 23 pesaing terpetakan ditambah 25 yang belum pasti (dihitung setengah) (0,5 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 15 PKL kopi/warkop terdaftar (2025), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 6 kantor, 3 mal, 37 sekolah.",
+          "Daya beli (proxy) lemah: 8,6% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,71 per 100 penduduk; individu DTKS 42,8 per 100 penduduk; pekerjaan formal 1,49% (proxy daya beli)."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 100,
+          "F": 79.3103,
+          "P": 4.3423,
+          "K": 65.5172,
+          "A": 48.2759,
+          "G": 24.1379
+        },
+        "score": 60,
+        "rank": 7,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 167,
+        "competitors_certain": 69,
+        "potential_customers": 120190,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 120.190 orang, lebih banyak dari 100% wilayah lain.",
+          "Kecocokan konsumen: Porsi Usia 15–34 32,1% (rata-rata kota 31,5%).",
+          "Persaingan: 69 pesaing terpetakan ditambah 62 yang belum pasti (dihitung setengah) (1,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 161 PKL makanan & minuman terdaftar (2025), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 6 kantor, 3 mal, 37 sekolah.",
+          "Daya beli (proxy) lemah: 8,6% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,71 per 100 penduduk; individu DTKS 42,8 per 100 penduduk; pekerjaan formal 1,49% (proxy daya beli)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 3,
+    "name": "Bojongloa Kaler",
+    "population": 127246,
+    "area_km2": 3.07,
+    "counts": {
+      "cafe": 15,
+      "restaurant": 61,
+      "snack": 11
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 89.6552,
+          "F": 62.069,
+          "P": 2.7586,
+          "K": 100,
+          "A": 57.4713,
+          "G": 58.6207
+        },
+        "score": 68,
+        "rank": 2,
+        "label": "Potensial",
+        "confidence": "Tinggi",
+        "competitors": 24,
+        "competitors_certain": 15,
+        "potential_customers": 102767,
+        "reasons": [
+          "Persaingan: 15 pesaing terpetakan ditambah 18 yang belum pasti (dihitung setengah) (0,2 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9).",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 102.767 orang, lebih banyak dari 90% wilayah lain.",
+          "Kecocokan konsumen: Porsi Usia 15–34 31,8% (rata-rata kota 31,5%)."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 8,8% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 3,67 per 100 penduduk; individu DTKS 73,4 per 100 penduduk; pekerjaan formal 1,75% (proxy daya beli).",
+          "Data DTKS wilayah ini memiliki lonjakan antartahun yang tidak wajar."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 89.6552,
+          "F": 62.069,
+          "P": 2.7586,
+          "K": 89.6552,
+          "A": 57.4713,
+          "G": 58.6207
+        },
+        "score": 66,
+        "rank": 3,
+        "label": "Potensial",
+        "confidence": "Tinggi",
+        "competitors": 90,
+        "competitors_certain": 61,
+        "potential_customers": 102767,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 102.767 orang, lebih banyak dari 90% wilayah lain.",
+          "Persaingan: 61 pesaing terpetakan ditambah 58 yang belum pasti (dihitung setengah) (0,9 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6).",
+          "Kecocokan konsumen: Porsi Usia 15–34 31,8% (rata-rata kota 31,5%)."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 8,8% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 3,67 per 100 penduduk; individu DTKS 73,4 per 100 penduduk; pekerjaan formal 1,75% (proxy daya beli).",
+          "Data DTKS wilayah ini memiliki lonjakan antartahun yang tidak wajar."
+        ]
+      }
+    }
+  },
+  {
+    "id": 4,
+    "name": "Andir",
+    "population": 99738,
+    "area_km2": 4.54,
+    "counts": {
+      "cafe": 45,
+      "restaurant": 126,
+      "snack": 16
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 68.9655,
+          "F": 24.1379,
+          "P": 13.2056,
+          "K": 37.931,
+          "A": 83.908,
+          "G": 55.1724
+        },
+        "score": 48,
+        "rank": 16,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 91,
+        "competitors_certain": 45,
+        "potential_customers": 80956,
+        "reasons": [
+          "Aksesibilitas: 40 halte terpetakan, 15,1 km jalan utama, pusat wilayah 132 m dari jalan utama.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 80.956 orang, lebih banyak dari 69% wilayah lain."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,2% (rata-rata kota 31,5%).",
+          "Daya beli (proxy) lemah: 11,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 3,13 per 100 penduduk; individu DTKS 37,0 per 100 penduduk; pekerjaan formal 2,29% (proxy daya beli)."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 68.9655,
+          "F": 24.1379,
+          "P": 13.2056,
+          "K": 27.5862,
+          "A": 83.908,
+          "G": 55.1724
+        },
+        "score": 46,
+        "rank": 18,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 273,
+        "competitors_certain": 126,
+        "potential_customers": 80956,
+        "reasons": [
+          "Aksesibilitas: 40 halte terpetakan, 15,1 km jalan utama, pusat wilayah 132 m dari jalan utama.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 80.956 orang, lebih banyak dari 69% wilayah lain."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,2% (rata-rata kota 31,5%).",
+          "Daya beli (proxy) lemah: 11,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 3,13 per 100 penduduk; individu DTKS 37,0 per 100 penduduk; pekerjaan formal 2,29% (proxy daya beli)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "Cicendo",
+    "population": 98485,
+    "area_km2": 7.25,
+    "counts": {
+      "cafe": 70,
+      "restaurant": 234,
+      "snack": 35
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 65.5172,
+          "F": 13.7931,
+          "P": 47.0754,
+          "K": 41.3793,
+          "A": 72.4138,
+          "G": 93.1034
+        },
+        "score": 54,
+        "rank": 11,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 87,
+        "competitors_certain": 70,
+        "potential_customers": 79580,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 13 kampus, 12 kantor, 6 mal, 65 sekolah.",
+          "Aksesibilitas: 54 halte terpetakan, 21,4 km jalan utama, pusat wilayah 215 m dari jalan utama.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 79.580 orang, lebih banyak dari 66% wilayah lain."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,0% (rata-rata kota 31,5%).",
+          "Persaingan informal: 12 PKL kopi/warkop terdaftar di wilayah ini (2025). Cek langsung harga dan lokasi mereka."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 65.5172,
+          "F": 13.7931,
+          "P": 47.0754,
+          "K": 24.1379,
+          "A": 72.4138,
+          "G": 93.1034
+        },
+        "score": 50,
+        "rank": 13,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 291,
+        "competitors_certain": 233,
+        "potential_customers": 79580,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 13 kampus, 12 kantor, 6 mal, 65 sekolah.",
+          "Aksesibilitas: 54 halte terpetakan, 21,4 km jalan utama, pusat wilayah 215 m dari jalan utama.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 79.580 orang, lebih banyak dari 66% wilayah lain."
+        ],
+        "risks": [
+          "Persaingan lemah: 233 pesaing terpetakan ditambah 116 yang belum pasti (dihitung setengah) (3,7 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 208 PKL makanan & minuman terdaftar (2025), tidak dihitung dalam skor.",
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,0% (rata-rata kota 31,5%)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 6,
+    "name": "Sukajadi",
+    "population": 105204,
+    "area_km2": 5.2,
+    "counts": {
+      "cafe": 94,
+      "restaurant": 215,
+      "snack": 14
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 72.4138,
+          "F": 34.4828,
+          "P": 33.2567,
+          "K": 27.5862,
+          "A": 56.3218,
+          "G": 44.8276
+        },
+        "score": 45,
+        "rank": 21,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 118,
+        "competitors_certain": 93,
+        "potential_customers": 85407,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 85.407 orang, lebih banyak dari 72% wilayah lain."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 16,1% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,87 per 100 penduduk; individu DTKS 32,1 per 100 penduduk; pekerjaan formal 3,67% (proxy daya beli).",
+          "Persaingan lemah: 93 pesaing terpetakan ditambah 50 yang belum pasti (dihitung setengah) (1,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 19 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 72.4138,
+          "F": 34.4828,
+          "P": 33.2567,
+          "K": 31.0345,
+          "A": 56.3218,
+          "G": 44.8276
+        },
+        "score": 46,
+        "rank": 19,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 263,
+        "competitors_certain": 214,
+        "potential_customers": 85407,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 85.407 orang, lebih banyak dari 72% wilayah lain."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 16,1% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,87 per 100 penduduk; individu DTKS 32,1 per 100 penduduk; pekerjaan formal 3,67% (proxy daya beli).",
+          "Persaingan lemah: 214 pesaing terpetakan ditambah 97 yang belum pasti (dihitung setengah) (3,1 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 237 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor."
+        ]
+      }
+    }
+  },
+  {
+    "id": 7,
+    "name": "Cidadap",
+    "population": 56789,
+    "area_km2": 7.7,
+    "counts": {
+      "cafe": 55,
+      "restaurant": 107,
+      "snack": 9
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 17.2414,
+          "F": 41.3793,
+          "P": 50.0383,
+          "K": 13.7931,
+          "A": 21.8391,
+          "G": 34.4828
+        },
+        "score": 28,
+        "rank": 30,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 106,
+        "competitors_certain": 56,
+        "potential_customers": 45487,
+        "reasons": [],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 45.487 orang, lebih banyak dari 17% wilayah lain.",
+          "Persaingan lemah: 56 pesaing terpetakan ditambah 15 yang belum pasti (dihitung setengah) (2,3 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 5 PKL kopi/warkop terdaftar (2020), tidak dihitung dalam skor."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 17.2414,
+          "F": 41.3793,
+          "P": 50.0383,
+          "K": 13.7931,
+          "A": 21.8391,
+          "G": 34.4828
+        },
+        "score": 28,
+        "rank": 30,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 240,
+        "competitors_certain": 107,
+        "potential_customers": 45487,
+        "reasons": [],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 45.487 orang, lebih banyak dari 17% wilayah lain.",
+          "Persaingan lemah: 107 pesaing terpetakan ditambah 74 yang belum pasti (dihitung setengah) (5,3 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 52 PKL makanan & minuman terdaftar (2020), tidak dihitung dalam skor."
+        ]
+      }
+    }
+  },
+  {
+    "id": 8,
+    "name": "Bandung Wetan",
+    "population": 29743,
+    "area_km2": 3.4,
+    "counts": {
+      "cafe": 244,
+      "restaurant": 422,
+      "snack": 54
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 3.4483,
+          "F": 3.4483,
+          "P": 68.9655,
+          "K": 0,
+          "A": 97.7011,
+          "G": 96.5517
+        },
+        "score": 37,
+        "rank": 28,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 464,
+        "competitors_certain": 244,
+        "potential_customers": 24043,
+        "reasons": [
+          "Aksesibilitas: 91 halte terpetakan, 19,0 km jalan utama, pusat wilayah 116 m dari jalan utama.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 11 kampus, 80 kantor, 8 mal, 55 sekolah.",
+          "Daya beli (proxy): 23,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); individu DTKS 24,6 per 100 penduduk; pekerjaan formal 4,53% (proxy daya beli)."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 29,8% (rata-rata kota 31,5%).",
+          "Persaingan lemah: 244 pesaing terpetakan ditambah 69 yang belum pasti (dihitung setengah) (19,3 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 18 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 3.4483,
+          "F": 3.4483,
+          "P": 68.9655,
+          "K": 0,
+          "A": 97.7011,
+          "G": 96.5517
+        },
+        "score": 37,
+        "rank": 27,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 853,
+        "competitors_certain": 423,
+        "potential_customers": 24043,
+        "reasons": [
+          "Aksesibilitas: 91 halte terpetakan, 19,0 km jalan utama, pusat wilayah 116 m dari jalan utama.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 11 kampus, 80 kantor, 8 mal, 55 sekolah.",
+          "Daya beli (proxy): 23,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); individu DTKS 24,6 per 100 penduduk; pekerjaan formal 4,53% (proxy daya beli)."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 29,8% (rata-rata kota 31,5%).",
+          "Persaingan lemah: 423 pesaing terpetakan ditambah 178 yang belum pasti (dihitung setengah) (35,5 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 98 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor."
+        ]
+      }
+    }
+  },
+  {
+    "id": 9,
+    "name": "Astanaanyar",
+    "population": 73907,
+    "area_km2": 2.64,
+    "counts": {
+      "cafe": 25,
+      "restaurant": 104,
+      "snack": 14
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 27.5862,
+          "F": 6.8966,
+          "P": 33.2312,
+          "K": 51.7241,
+          "A": 94.2529,
+          "G": 37.931
+        },
+        "score": 40,
+        "rank": 26,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 54,
+        "competitors_certain": 25,
+        "potential_customers": 59365,
+        "reasons": [
+          "Aksesibilitas: 28 halte terpetakan, 9,3 km jalan utama, pusat wilayah 73 m dari jalan utama."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 59.365 orang, lebih banyak dari 28% wilayah lain.",
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 30,1% (rata-rata kota 31,5%)."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 27.5862,
+          "F": 6.8966,
+          "P": 33.2312,
+          "K": 20.6897,
+          "A": 94.2529,
+          "G": 37.931
+        },
+        "score": 34,
+        "rank": 28,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 242,
+        "competitors_certain": 104,
+        "potential_customers": 59365,
+        "reasons": [
+          "Aksesibilitas: 28 halte terpetakan, 9,3 km jalan utama, pusat wilayah 73 m dari jalan utama."
+        ],
+        "risks": [
+          "Persaingan lemah: 104 pesaing terpetakan ditambah 82 yang belum pasti (dihitung setengah) (4,1 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 547 PKL makanan & minuman terdaftar (2025), tidak dihitung dalam skor.",
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 30,1% (rata-rata kota 31,5%)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 10,
+    "name": "Regol",
+    "population": 82112,
+    "area_km2": 4.75,
+    "counts": {
+      "cafe": 43,
+      "restaurant": 152,
+      "snack": 13
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 48.2759,
+          "F": 10.3448,
+          "P": 49.4253,
+          "K": 58.6207,
+          "A": 80.4598,
+          "G": 48.2759
+        },
+        "score": 48,
+        "rank": 20,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 56,
+        "competitors_certain": 43,
+        "potential_customers": 66511,
+        "reasons": [
+          "Aksesibilitas: 42 halte terpetakan, 16,7 km jalan utama, pusat wilayah 225 m dari jalan utama."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 30,3% (rata-rata kota 31,5%).",
+          "Persaingan informal: 21 PKL kopi/warkop terdaftar di wilayah ini (2020). Cek langsung harga dan lokasi mereka."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 48.2759,
+          "F": 10.3448,
+          "P": 49.4253,
+          "K": 41.3793,
+          "A": 80.4598,
+          "G": 48.2759
+        },
+        "score": 44,
+        "rank": 24,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 193,
+        "competitors_certain": 152,
+        "potential_customers": 66511,
+        "reasons": [
+          "Aksesibilitas: 42 halte terpetakan, 16,7 km jalan utama, pusat wilayah 225 m dari jalan utama."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 30,3% (rata-rata kota 31,5%).",
+          "Persaingan informal: 271 PKL makanan & minuman terdaftar di wilayah ini (2020). Cek langsung harga dan lokasi mereka."
+        ]
+      }
+    }
+  },
+  {
+    "id": 11,
+    "name": "Batununggal",
+    "population": 123824,
+    "area_km2": 4.79,
+    "counts": {
+      "cafe": 50,
+      "restaurant": 126,
+      "snack": 16
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 86.2069,
+          "F": 55.1724,
+          "P": 15.2235,
+          "K": 44.8276,
+          "A": 83.908,
+          "G": 62.069
+        },
+        "score": 61,
+        "rank": 6,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 105,
+        "competitors_certain": 50,
+        "potential_customers": 101675,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 101.675 orang, lebih banyak dari 86% wilayah lain.",
+          "Aksesibilitas: 43 halte terpetakan, 16,5 km jalan utama, pusat wilayah 190 m dari jalan utama.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 3 kampus, 18 kantor, 5 mal, 48 sekolah."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 13,0% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 3,51 per 100 penduduk; individu DTKS 37,1 per 100 penduduk; pekerjaan formal 2,79% (proxy daya beli).",
+          "Kelengkapan data pesaing untuk kategori ini belum bisa diuji terhadap daftar resmi."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 86.2069,
+          "F": 55.1724,
+          "P": 15.2235,
+          "K": 48.2759,
+          "A": 83.908,
+          "G": 62.069
+        },
+        "score": 61,
+        "rank": 6,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 267,
+        "competitors_certain": 125,
+        "potential_customers": 101675,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 101.675 orang, lebih banyak dari 86% wilayah lain.",
+          "Aksesibilitas: 43 halte terpetakan, 16,5 km jalan utama, pusat wilayah 190 m dari jalan utama.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 3 kampus, 18 kantor, 5 mal, 48 sekolah."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 13,0% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 3,51 per 100 penduduk; individu DTKS 37,1 per 100 penduduk; pekerjaan formal 2,79% (proxy daya beli).",
+          "Kelengkapan data pesaing untuk kategori ini belum bisa diuji terhadap daftar resmi."
+        ]
+      }
+    }
+  },
+  {
+    "id": 12,
+    "name": "Lengkong",
+    "population": 72211,
+    "area_km2": 5.79,
+    "counts": {
+      "cafe": 174,
+      "restaurant": 271,
+      "snack": 23
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 24.1379,
+          "F": 44.8276,
+          "P": 88.3525,
+          "K": 6.8966,
+          "A": 68.9655,
+          "G": 89.6552
+        },
+        "score": 48,
+        "rank": 19,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 206,
+        "competitors_certain": 174,
+        "potential_customers": 59102,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 9 kampus, 21 kantor, 4 mal, 58 sekolah.",
+          "Daya beli (proxy): 27,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,14 per 100 penduduk; individu DTKS 18,9 per 100 penduduk; pekerjaan formal 7,13% (proxy daya beli).",
+          "Aksesibilitas: 112 halte terpetakan, 17,5 km jalan utama, pusat wilayah 315 m dari jalan utama."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 59.102 orang, lebih banyak dari 24% wilayah lain.",
+          "Persaingan lemah: 174 pesaing terpetakan ditambah 63 yang belum pasti (dihitung setengah) (3,5 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9)."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 24.1379,
+          "F": 44.8276,
+          "P": 88.3525,
+          "K": 6.8966,
+          "A": 68.9655,
+          "G": 89.6552
+        },
+        "score": 48,
+        "rank": 17,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 369,
+        "competitors_certain": 271,
+        "potential_customers": 59102,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 9 kampus, 21 kantor, 4 mal, 58 sekolah.",
+          "Daya beli (proxy): 27,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,14 per 100 penduduk; individu DTKS 18,9 per 100 penduduk; pekerjaan formal 7,13% (proxy daya beli).",
+          "Aksesibilitas: 112 halte terpetakan, 17,5 km jalan utama, pusat wilayah 315 m dari jalan utama."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 59.102 orang, lebih banyak dari 24% wilayah lain.",
+          "Persaingan lemah: 271 pesaing terpetakan ditambah 196 yang belum pasti (dihitung setengah) (6,2 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 13,
+    "name": "Cibeunying Kidul",
+    "population": 116386,
+    "area_km2": 4.1,
+    "counts": {
+      "cafe": 31,
+      "restaurant": 58,
+      "snack": 8
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 79.3103,
+          "F": 37.931,
+          "P": 43.8059,
+          "K": 79.3103,
+          "A": 44.8276,
+          "G": 75.8621
+        },
+        "score": 62,
+        "rank": 4,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 41,
+        "competitors_certain": 31,
+        "potential_customers": 94533,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 94.533 orang, lebih banyak dari 79% wilayah lain.",
+          "Persaingan: 31 pesaing terpetakan ditambah 20 yang belum pasti (dihitung setengah) (0,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 13 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 4 kampus, 33 kantor, 0 mal, 47 sekolah."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,3% (rata-rata kota 31,5%).",
+          "Persaingan informal: 13 PKL kopi/warkop terdaftar di wilayah ini (2024). Cek langsung harga dan lokasi mereka."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 79.3103,
+          "F": 37.931,
+          "P": 43.8059,
+          "K": 82.7586,
+          "A": 44.8276,
+          "G": 75.8621
+        },
+        "score": 62,
+        "rank": 4,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 100,
+        "competitors_certain": 59,
+        "potential_customers": 94533,
+        "reasons": [
+          "Persaingan: 59 pesaing terpetakan ditambah 81 yang belum pasti (dihitung setengah) (1,1 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 75 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 94.533 orang, lebih banyak dari 79% wilayah lain.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 4 kampus, 33 kantor, 0 mal, 47 sekolah."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,3% (rata-rata kota 31,5%).",
+          "Persaingan informal: 75 PKL makanan & minuman terdaftar di wilayah ini (2024). Cek langsung harga dan lokasi mereka."
+        ]
+      }
+    }
+  },
+  {
+    "id": 14,
+    "name": "Bandung Kulon",
+    "population": 140005,
+    "area_km2": 6.9,
+    "counts": {
+      "cafe": 15,
+      "restaurant": 39,
+      "snack": 6
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 96.5517,
+          "F": 93.1034,
+          "P": 13.41,
+          "K": 89.6552,
+          "A": 45.977,
+          "G": 17.2414
+        },
+        "score": 67,
+        "rank": 3,
+        "label": "Potensial",
+        "confidence": "Sedang",
+        "competitors": 43,
+        "competitors_certain": 15,
+        "potential_customers": 113347,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 113.347 orang, lebih banyak dari 97% wilayah lain.",
+          "Kecocokan konsumen: Porsi Usia 15–34 32,5% (rata-rata kota 31,5%).",
+          "Persaingan: 15 pesaing terpetakan ditambah 21 yang belum pasti (dihitung setengah) (0,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 15 PKL kopi/warkop terdaftar (2025), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 5 kantor, 1 mal, 42 sekolah.",
+          "Daya beli (proxy) lemah: 10,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,62 per 100 penduduk; individu DTKS 34,7 per 100 penduduk; pekerjaan formal 2,12% (proxy daya beli)."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 96.5517,
+          "F": 93.1034,
+          "P": 13.41,
+          "K": 86.2069,
+          "A": 45.977,
+          "G": 17.2414
+        },
+        "score": 66,
+        "rank": 2,
+        "label": "Potensial",
+        "confidence": "Sedang",
+        "competitors": 108,
+        "competitors_certain": 39,
+        "potential_customers": 113347,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 113.347 orang, lebih banyak dari 97% wilayah lain.",
+          "Kecocokan konsumen: Porsi Usia 15–34 32,5% (rata-rata kota 31,5%).",
+          "Persaingan: 39 pesaing terpetakan ditambah 51 yang belum pasti (dihitung setengah) (0,9 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 123 PKL makanan & minuman terdaftar (2025), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 5 kantor, 1 mal, 42 sekolah.",
+          "Daya beli (proxy) lemah: 10,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,62 per 100 penduduk; individu DTKS 34,7 per 100 penduduk; pekerjaan formal 2,12% (proxy daya beli)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 15,
+    "name": "Kiaracondong",
+    "population": 133548,
+    "area_km2": 5.67,
+    "counts": {
+      "cafe": 29,
+      "restaurant": 45,
+      "snack": 12
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 93.1034,
+          "F": 58.6207,
+          "P": 22.0434,
+          "K": 93.1034,
+          "A": 56.3218,
+          "G": 72.4138
+        },
+        "score": 70,
+        "rank": 1,
+        "label": "Potensial",
+        "confidence": "Tinggi",
+        "competitors": 37,
+        "competitors_certain": 28,
+        "potential_customers": 108451,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 108.451 orang, lebih banyak dari 93% wilayah lain.",
+          "Persaingan: 28 pesaing terpetakan ditambah 18 yang belum pasti (dihitung setengah) (0,3 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 8 PKL kopi/warkop terdaftar (2025), tidak dihitung dalam skor.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 6 kampus, 8 kantor, 6 mal, 56 sekolah."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 12,2% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,24 per 100 penduduk; individu DTKS 77,9 per 100 penduduk; pekerjaan formal 3,25% (proxy daya beli).",
+          "Data DTKS wilayah ini memiliki lonjakan antartahun yang tidak wajar."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 93.1034,
+          "F": 58.6207,
+          "P": 22.0434,
+          "K": 93.1034,
+          "A": 56.3218,
+          "G": 72.4138
+        },
+        "score": 70,
+        "rank": 1,
+        "label": "Potensial",
+        "confidence": "Tinggi",
+        "competitors": 79,
+        "competitors_certain": 45,
+        "potential_customers": 108451,
+        "reasons": [
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 108.451 orang, lebih banyak dari 93% wilayah lain.",
+          "Persaingan: 45 pesaing terpetakan ditambah 67 yang belum pasti (dihitung setengah) (0,7 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 125 PKL makanan & minuman terdaftar (2025), tidak dihitung dalam skor.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 6 kampus, 8 kantor, 6 mal, 56 sekolah."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 12,2% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,24 per 100 penduduk; individu DTKS 77,9 per 100 penduduk; pekerjaan formal 3,25% (proxy daya beli).",
+          "Persaingan informal: 125 PKL makanan & minuman terdaftar di wilayah ini (2025). Cek langsung harga dan lokasi mereka."
+        ]
+      }
+    }
+  },
+  {
+    "id": 16,
+    "name": "Bojongloa Kidul",
+    "population": 90425,
+    "area_km2": 4.88,
+    "counts": {
+      "cafe": 25,
+      "restaurant": 77,
+      "snack": 18
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 58.6207,
+          "F": 72.4138,
+          "P": 21.8902,
+          "K": 62.069,
+          "A": 54.5977,
+          "G": 41.3793
+        },
+        "score": 55,
+        "rank": 9,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 55,
+        "competitors_certain": 25,
+        "potential_customers": 73623,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 31,9% (rata-rata kota 31,5%).",
+          "Persaingan: 25 pesaing terpetakan ditambah 16 yang belum pasti (dihitung setengah) (0,7 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 26 PKL kopi/warkop terdaftar (2025), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 11,7% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,34 per 100 penduduk; individu DTKS 29,4 per 100 penduduk; pekerjaan formal 2,08% (proxy daya beli).",
+          "Kelengkapan data pesaing untuk kategori ini belum bisa diuji terhadap daftar resmi."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 58.6207,
+          "F": 72.4138,
+          "P": 21.8902,
+          "K": 55.1724,
+          "A": 54.5977,
+          "G": 41.3793
+        },
+        "score": 54,
+        "rank": 10,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 184,
+        "competitors_certain": 77,
+        "potential_customers": 73623,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 31,9% (rata-rata kota 31,5%)."
+        ],
+        "risks": [
+          "Daya beli (proxy) lemah: 11,7% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,34 per 100 penduduk; individu DTKS 29,4 per 100 penduduk; pekerjaan formal 2,08% (proxy daya beli).",
+          "Kelengkapan data pesaing untuk kategori ini belum bisa diuji terhadap daftar resmi."
+        ]
+      }
+    }
+  },
+  {
+    "id": 17,
+    "name": "Cibeunying Kaler",
+    "population": 72968,
+    "area_km2": 4.6,
+    "counts": {
+      "cafe": 69,
+      "restaurant": 72,
+      "snack": 7
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 31.0345,
+          "F": 31.0345,
+          "P": 68.5057,
+          "K": 17.2414,
+          "A": 42.5287,
+          "G": 79.3103
+        },
+        "score": 41,
+        "rank": 25,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 137,
+        "competitors_certain": 69,
+        "potential_customers": 59657,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 10 kampus, 21 kantor, 0 mal, 46 sekolah.",
+          "Daya beli (proxy): 21,0% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,05 per 100 penduduk; individu DTKS 24,5 per 100 penduduk; pekerjaan formal 4,63% (proxy daya beli)."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,3% (rata-rata kota 31,5%).",
+          "Persaingan lemah: 69 pesaing terpetakan ditambah 26 yang belum pasti (dihitung setengah) (2,3 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 2 PKL kopi/warkop terdaftar (2025), tidak dihitung dalam skor."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 31.0345,
+          "F": 31.0345,
+          "P": 68.5057,
+          "K": 37.931,
+          "A": 42.5287,
+          "G": 79.3103
+        },
+        "score": 45,
+        "rank": 20,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 182,
+        "competitors_certain": 72,
+        "potential_customers": 59657,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 10 kampus, 21 kantor, 0 mal, 46 sekolah.",
+          "Daya beli (proxy): 21,0% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 2,05 per 100 penduduk; individu DTKS 24,5 per 100 penduduk; pekerjaan formal 4,63% (proxy daya beli)."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 59.657 orang, lebih banyak dari 31% wilayah lain.",
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,3% (rata-rata kota 31,5%)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 18,
+    "name": "Sumur Bandung",
+    "population": 41216,
+    "area_km2": 3.44,
+    "counts": {
+      "cafe": 182,
+      "restaurant": 279,
+      "snack": 37
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 6.8966,
+          "F": 68.9655,
+          "P": 79.7446,
+          "K": 3.4483,
+          "A": 96.5517,
+          "G": 82.7586
+        },
+        "score": 51,
+        "rank": 13,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 343,
+        "competitors_certain": 182,
+        "potential_customers": 33989,
+        "reasons": [
+          "Aksesibilitas: 74 halte terpetakan, 14,7 km jalan utama, pusat wilayah 102 m dari jalan utama.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 6 kampus, 29 kantor, 6 mal, 36 sekolah.",
+          "Daya beli (proxy): 20,6% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,72 per 100 penduduk; individu DTKS 19,7 per 100 penduduk; pekerjaan formal 7,76% (proxy daya beli)."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 33.989 orang, lebih banyak dari 7% wilayah lain.",
+          "Persaingan lemah: 182 pesaing terpetakan ditambah 48 yang belum pasti (dihitung setengah) (10,1 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 0 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 6.8966,
+          "F": 68.9655,
+          "P": 79.7446,
+          "K": 3.4483,
+          "A": 96.5517,
+          "G": 82.7586
+        },
+        "score": 51,
+        "rank": 12,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 567,
+        "competitors_certain": 280,
+        "potential_customers": 33989,
+        "reasons": [
+          "Aksesibilitas: 74 halte terpetakan, 14,7 km jalan utama, pusat wilayah 102 m dari jalan utama.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 6 kampus, 29 kantor, 6 mal, 36 sekolah.",
+          "Daya beli (proxy): 20,6% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,72 per 100 penduduk; individu DTKS 19,7 per 100 penduduk; pekerjaan formal 7,76% (proxy daya beli)."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 33.989 orang, lebih banyak dari 7% wilayah lain.",
+          "Persaingan lemah: 280 pesaing terpetakan ditambah 120 yang belum pasti (dihitung setengah) (16,7 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 86 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor."
+        ]
+      }
+    }
+  },
+  {
+    "id": 19,
+    "name": "Antapani",
+    "population": 83110,
+    "area_km2": 4.22,
+    "counts": {
+      "cafe": 39,
+      "restaurant": 71,
+      "snack": 7
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 41.3793,
+          "F": 0,
+          "P": 97.2414,
+          "K": 31.0345,
+          "A": 13.7931,
+          "G": 13.7931
+        },
+        "score": 28,
+        "rank": 29,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 83,
+        "competitors_certain": 39,
+        "potential_customers": 65516,
+        "reasons": [
+          "Daya beli (proxy): 29,4% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 0,98 per 100 penduduk; individu DTKS 19,6 per 100 penduduk; pekerjaan formal 7,09% (proxy daya beli)."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 6 kantor, 1 mal, 39 sekolah.",
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 29,8% (rata-rata kota 31,5%)."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 41.3793,
+          "F": 0,
+          "P": 97.2414,
+          "K": 44.8276,
+          "A": 13.7931,
+          "G": 13.7931
+        },
+        "score": 31,
+        "rank": 29,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 178,
+        "competitors_certain": 71,
+        "potential_customers": 65516,
+        "reasons": [
+          "Daya beli (proxy): 29,4% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 0,98 per 100 penduduk; individu DTKS 19,6 per 100 penduduk; pekerjaan formal 7,09% (proxy daya beli)."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 6 kantor, 1 mal, 39 sekolah.",
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 29,8% (rata-rata kota 31,5%)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 20,
+    "name": "Bandung Kidul",
+    "population": 63553,
+    "area_km2": 5.22,
+    "counts": {
+      "cafe": 14,
+      "restaurant": 46,
+      "snack": 8
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 20.6897,
+          "F": 75.8621,
+          "P": 50.9579,
+          "K": 86.2069,
+          "A": 31.0345,
+          "G": 10.3448
+        },
+        "score": 48,
+        "rank": 18,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 21,
+        "competitors_certain": 14,
+        "potential_customers": 52421,
+        "reasons": [
+          "Persaingan: 14 pesaing terpetakan ditambah 14 yang belum pasti (dihitung setengah) (0,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 9 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor.",
+          "Kecocokan konsumen: Porsi Usia 15–34 32,0% (rata-rata kota 31,5%)."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 52.421 orang, lebih banyak dari 21% wilayah lain.",
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 3 kampus, 10 kantor, 0 mal, 16 sekolah."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 20.6897,
+          "F": 75.8621,
+          "P": 50.9579,
+          "K": 68.9655,
+          "A": 31.0345,
+          "G": 10.3448
+        },
+        "score": 44,
+        "rank": 23,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 72,
+        "competitors_certain": 47,
+        "potential_customers": 52421,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 32,0% (rata-rata kota 31,5%).",
+          "Persaingan: 47 pesaing terpetakan ditambah 50 yang belum pasti (dihitung setengah) (1,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 139 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 52.421 orang, lebih banyak dari 21% wilayah lain.",
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 3 kampus, 10 kantor, 0 mal, 16 sekolah."
+        ]
+      }
+    }
+  },
+  {
+    "id": 21,
+    "name": "Buahbatu",
+    "population": 109559,
+    "area_km2": 7.36,
+    "counts": {
+      "cafe": 41,
+      "restaurant": 69,
+      "snack": 10
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 75.8621,
+          "F": 48.2759,
+          "P": 79.106,
+          "K": 48.2759,
+          "A": 48.2759,
+          "G": 68.9655
+        },
+        "score": 60,
+        "rank": 7,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 87,
+        "competitors_certain": 42,
+        "potential_customers": 88129,
+        "reasons": [
+          "Daya beli (proxy): 24,7% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,69 per 100 penduduk; individu DTKS 20,3 per 100 penduduk; pekerjaan formal 5,52% (proxy daya beli).",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 88.129 orang, lebih banyak dari 76% wilayah lain.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 1 kampus, 24 kantor, 3 mal, 61 sekolah."
+        ],
+        "risks": [
+          "Kelengkapan data pesaing untuk kategori ini belum bisa diuji terhadap daftar resmi.",
+          "Data DTKS wilayah ini memiliki lonjakan antartahun yang tidak wajar."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 75.8621,
+          "F": 48.2759,
+          "P": 79.106,
+          "K": 58.6207,
+          "A": 48.2759,
+          "G": 68.9655
+        },
+        "score": 62,
+        "rank": 5,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 171,
+        "competitors_certain": 70,
+        "potential_customers": 88129,
+        "reasons": [
+          "Daya beli (proxy): 24,7% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,69 per 100 penduduk; individu DTKS 20,3 per 100 penduduk; pekerjaan formal 5,52% (proxy daya beli).",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 88.129 orang, lebih banyak dari 76% wilayah lain.",
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 1 kampus, 24 kantor, 3 mal, 61 sekolah."
+        ],
+        "risks": [
+          "Kelengkapan data pesaing untuk kategori ini belum bisa diuji terhadap daftar resmi.",
+          "Persaingan informal: 165 PKL makanan & minuman terdaftar di wilayah ini (2025). Cek langsung harga dan lokasi mereka."
+        ]
+      }
+    }
+  },
+  {
+    "id": 22,
+    "name": "Rancasari",
+    "population": 91045,
+    "area_km2": 6.91,
+    "counts": {
+      "cafe": 28,
+      "restaurant": 48,
+      "snack": 9
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 55.1724,
+          "F": 27.5862,
+          "P": 90.5172,
+          "K": 55.1724,
+          "A": 12.6437,
+          "G": 31.0345
+        },
+        "score": 43,
+        "rank": 24,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 62,
+        "competitors_certain": 29,
+        "potential_customers": 73133,
+        "reasons": [
+          "Daya beli (proxy): 25,6% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); individu DTKS 16,5 per 100 penduduk; pekerjaan formal 5,86% (proxy daya beli)."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,2% (rata-rata kota 31,5%).",
+          "Aksesibilitas lemah: 11 halte terpetakan, 6,0 km jalan utama, pusat wilayah 659 m dari jalan utama."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 55.1724,
+          "F": 27.5862,
+          "P": 90.5172,
+          "K": 62.069,
+          "A": 12.6437,
+          "G": 31.0345
+        },
+        "score": 45,
+        "rank": 22,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 124,
+        "competitors_certain": 48,
+        "potential_customers": 73133,
+        "reasons": [
+          "Daya beli (proxy): 25,6% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); individu DTKS 16,5 per 100 penduduk; pekerjaan formal 5,86% (proxy daya beli).",
+          "Persaingan: 48 pesaing terpetakan ditambah 53 yang belum pasti (dihitung setengah) (1,7 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 206 PKL makanan & minuman terdaftar (2020), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Kecocokan konsumen lemah: Porsi Usia 15–34 31,2% (rata-rata kota 31,5%).",
+          "Aksesibilitas lemah: 11 halte terpetakan, 6,0 km jalan utama, pusat wilayah 659 m dari jalan utama."
+        ]
+      }
+    }
+  },
+  {
+    "id": 23,
+    "name": "Arcamanik",
+    "population": 84989,
+    "area_km2": 7.32,
+    "counts": {
+      "cafe": 22,
+      "restaurant": 53,
+      "snack": 5
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 51.7241,
+          "F": 51.7241,
+          "P": 80.281,
+          "K": 72.4138,
+          "A": 35.6322,
+          "G": 51.7241
+        },
+        "score": 56,
+        "rank": 8,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 31,
+        "competitors_certain": 22,
+        "potential_customers": 68776,
+        "reasons": [
+          "Daya beli (proxy): 24,8% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,98 per 100 penduduk; individu DTKS 23,1 per 100 penduduk; pekerjaan formal 6,56% (proxy daya beli).",
+          "Persaingan: 22 pesaing terpetakan ditambah 17 yang belum pasti (dihitung setengah) (0,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9)."
+        ],
+        "risks": [
+          "Aksesibilitas lemah: 16 halte terpetakan, 13,4 km jalan utama, pusat wilayah 357 m dari jalan utama.",
+          "Mahasiswa perantau tidak tercatat di data kependudukan; cek langsung kepadatan kos dan kampus."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 51.7241,
+          "F": 51.7241,
+          "P": 80.281,
+          "K": 79.3103,
+          "A": 35.6322,
+          "G": 51.7241
+        },
+        "score": 58,
+        "rank": 8,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 75,
+        "competitors_certain": 53,
+        "potential_customers": 68776,
+        "reasons": [
+          "Daya beli (proxy): 24,8% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,98 per 100 penduduk; individu DTKS 23,1 per 100 penduduk; pekerjaan formal 6,56% (proxy daya beli).",
+          "Persaingan: 53 pesaing terpetakan ditambah 44 yang belum pasti (dihitung setengah) (1,1 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6)."
+        ],
+        "risks": [
+          "Aksesibilitas lemah: 16 halte terpetakan, 13,4 km jalan utama, pusat wilayah 357 m dari jalan utama.",
+          "Mahasiswa perantau tidak tercatat di data kependudukan; cek langsung kepadatan kos dan kampus."
+        ]
+      }
+    }
+  },
+  {
+    "id": 24,
+    "name": "Cibiru",
+    "population": 80805,
+    "area_km2": 6.66,
+    "counts": {
+      "cafe": 19,
+      "restaurant": 28,
+      "snack": 2
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 44.8276,
+          "F": 100,
+          "P": 44.6743,
+          "K": 82.7586,
+          "A": 2.2989,
+          "G": 27.5862
+        },
+        "score": 54,
+        "rank": 10,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 28,
+        "competitors_certain": 19,
+        "potential_customers": 65681,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 33,1% (rata-rata kota 31,5%).",
+          "Persaingan: 19 pesaing terpetakan ditambah 18 yang belum pasti (dihitung setengah) (0,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9)."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 2 kampus, 0 kantor, 0 mal, 50 sekolah.",
+          "Aksesibilitas lemah: 5 halte terpetakan, 1,8 km jalan utama, pusat wilayah 1.652 m dari jalan utama."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 44.8276,
+          "F": 100,
+          "P": 44.6743,
+          "K": 96.5517,
+          "A": 2.2989,
+          "G": 27.5862
+        },
+        "score": 57,
+        "rank": 9,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 40,
+        "competitors_certain": 28,
+        "potential_customers": 65681,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 33,1% (rata-rata kota 31,5%).",
+          "Persaingan: 28 pesaing terpetakan ditambah 23 yang belum pasti (dihitung setengah) (0,6 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6)."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 2 kampus, 0 kantor, 0 mal, 50 sekolah.",
+          "Aksesibilitas lemah: 5 halte terpetakan, 1,8 km jalan utama, pusat wilayah 1.652 m dari jalan utama."
+        ]
+      }
+    }
+  },
+  {
+    "id": 25,
+    "name": "Ujungberung",
+    "population": 96471,
+    "area_km2": 6.11,
+    "counts": {
+      "cafe": 15,
+      "restaurant": 44,
+      "snack": 11
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 62.069,
+          "F": 86.2069,
+          "P": 43.014,
+          "K": 75.8621,
+          "A": 3.4483,
+          "G": 6.8966
+        },
+        "score": 51,
+        "rank": 14,
+        "label": "Perlu cek lapangan",
+        "confidence": "Sedang",
+        "competitors": 34,
+        "competitors_certain": 15,
+        "potential_customers": 77112,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 32,2% (rata-rata kota 31,5%).",
+          "Persaingan: 15 pesaing terpetakan ditambah 11 yang belum pasti (dihitung setengah) (0,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 3 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 77.112 orang, lebih banyak dari 62% wilayah lain."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 1 kampus, 6 kantor, 0 mal, 29 sekolah.",
+          "Aksesibilitas lemah: 3 halte terpetakan, 2,8 km jalan utama, pusat wilayah 1.254 m dari jalan utama."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 62.069,
+          "F": 86.2069,
+          "P": 43.014,
+          "K": 72.4138,
+          "A": 3.4483,
+          "G": 6.8966
+        },
+        "score": 50,
+        "rank": 15,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 104,
+        "competitors_certain": 45,
+        "potential_customers": 77112,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 32,2% (rata-rata kota 31,5%).",
+          "Persaingan: 45 pesaing terpetakan ditambah 35 yang belum pasti (dihitung setengah) (1,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 87 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor.",
+          "Potensi permintaan: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 77.112 orang, lebih banyak dari 62% wilayah lain."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 1 kampus, 6 kantor, 0 mal, 29 sekolah.",
+          "Aksesibilitas lemah: 3 halte terpetakan, 2,8 km jalan utama, pusat wilayah 1.254 m dari jalan utama."
+        ]
+      }
+    }
+  },
+  {
+    "id": 26,
+    "name": "Gedebage",
+    "population": 45270,
+    "area_km2": 9.88,
+    "counts": {
+      "cafe": 35,
+      "restaurant": 90,
+      "snack": 18
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 13.7931,
+          "F": 82.7586,
+          "P": 75.0702,
+          "K": 20.6897,
+          "A": 33.3333,
+          "G": 86.2069
+        },
+        "score": 49,
+        "rank": 15,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 63,
+        "competitors_certain": 34,
+        "potential_customers": 37186,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 1 kampus, 63 kantor, 2 mal, 28 sekolah.",
+          "Kecocokan konsumen: Porsi Usia 15–34 32,2% (rata-rata kota 31,5%).",
+          "Daya beli (proxy): 24,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,64 per 100 penduduk; individu DTKS 31,6 per 100 penduduk; pekerjaan formal 6,53% (proxy daya beli)."
+        ],
+        "risks": [
+          "Persaingan lemah: 34 pesaing terpetakan ditambah 7 yang belum pasti (dihitung setengah) (1,7 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 16 PKL kopi/warkop terdaftar (2019), tidak dihitung dalam skor.",
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 37.186 orang, lebih banyak dari 14% wilayah lain."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 13.7931,
+          "F": 82.7586,
+          "P": 75.0702,
+          "K": 17.2414,
+          "A": 33.3333,
+          "G": 86.2069
+        },
+        "score": 48,
+        "rank": 16,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 161,
+        "competitors_certain": 90,
+        "potential_customers": 37186,
+        "reasons": [
+          "Pembangkit kunjungan (kampus, kantor, mal, sekolah): 1 kampus, 63 kantor, 2 mal, 28 sekolah.",
+          "Kecocokan konsumen: Porsi Usia 15–34 32,2% (rata-rata kota 31,5%).",
+          "Daya beli (proxy): 24,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,64 per 100 penduduk; individu DTKS 31,6 per 100 penduduk; pekerjaan formal 6,53% (proxy daya beli)."
+        ],
+        "risks": [
+          "Persaingan lemah: 90 pesaing terpetakan ditambah 13 yang belum pasti (dihitung setengah) (4,3 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 250 PKL makanan & minuman terdaftar (2019), tidak dihitung dalam skor.",
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 37.186 orang, lebih banyak dari 14% wilayah lain."
+        ]
+      }
+    }
+  },
+  {
+    "id": 27,
+    "name": "Panyileukan",
+    "population": 42610,
+    "area_km2": 5.2,
+    "counts": {
+      "cafe": 15,
+      "restaurant": 29,
+      "snack": 3
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 10.3448,
+          "F": 89.6552,
+          "P": 82.401,
+          "K": 65.5172,
+          "A": 24.1379,
+          "G": 20.6897
+        },
+        "score": 48,
+        "rank": 17,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 21,
+        "competitors_certain": 15,
+        "potential_customers": 34236,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 32,3% (rata-rata kota 31,5%).",
+          "Daya beli (proxy): 24,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,92 per 100 penduduk; individu DTKS 25,3 per 100 penduduk; pekerjaan formal 6,92% (proxy daya beli).",
+          "Persaingan: 15 pesaing terpetakan ditambah 11 yang belum pasti (dihitung setengah) (0,6 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 10 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 4 kampus, 4 kantor, 0 mal, 28 sekolah.",
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 34.236 orang, lebih banyak dari 10% wilayah lain."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 10.3448,
+          "F": 89.6552,
+          "P": 82.401,
+          "K": 75.8621,
+          "A": 24.1379,
+          "G": 20.6897
+        },
+        "score": 50,
+        "rank": 14,
+        "label": "Perlu cek lapangan",
+        "confidence": "Tinggi",
+        "competitors": 43,
+        "competitors_certain": 29,
+        "potential_customers": 34236,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 32,3% (rata-rata kota 31,5%).",
+          "Daya beli (proxy): 24,9% penduduk tamat diploma/sarjana (rata-rata kota 17,0%); warga P3KE 1,92 per 100 penduduk; individu DTKS 25,3 per 100 penduduk; pekerjaan formal 6,92% (proxy daya beli).",
+          "Persaingan: 29 pesaing terpetakan ditambah 27 yang belum pasti (dihitung setengah) (1,2 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 70 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor."
+        ],
+        "risks": [
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 4 kampus, 4 kantor, 0 mal, 28 sekolah.",
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 34.236 orang, lebih banyak dari 10% wilayah lain."
+        ]
+      }
+    }
+  },
+  {
+    "id": 28,
+    "name": "Cinambo",
+    "population": 26937,
+    "area_km2": 4.29,
+    "counts": {
+      "cafe": 19,
+      "restaurant": 27,
+      "snack": 5
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 0,
+          "F": 96.5517,
+          "P": 45.2363,
+          "K": 24.1379,
+          "A": 59.7701,
+          "G": 0
+        },
+        "score": 38,
+        "rank": 27,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 33,
+        "competitors_certain": 19,
+        "potential_customers": 21687,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 32,9% (rata-rata kota 31,5%)."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 21.687 orang, lebih banyak dari 0% wilayah lain.",
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 3 kantor, 2 mal, 11 sekolah."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 0,
+          "F": 96.5517,
+          "P": 45.2363,
+          "K": 51.7241,
+          "A": 59.7701,
+          "G": 0
+        },
+        "score": 43,
+        "rank": 26,
+        "label": "Kurang potensial",
+        "confidence": "Sedang",
+        "competitors": 56,
+        "competitors_certain": 27,
+        "potential_customers": 21687,
+        "reasons": [
+          "Kecocokan konsumen: Porsi Usia 15–34 32,9% (rata-rata kota 31,5%)."
+        ],
+        "risks": [
+          "Potensi permintaan lemah: Calon pelanggan (usia kerja + ½ pelajar/mahasiswa) sekitar 21.687 orang, lebih banyak dari 0% wilayah lain.",
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 3 kantor, 2 mal, 11 sekolah."
+        ]
+      }
+    }
+  },
+  {
+    "id": 29,
+    "name": "Mandalajati",
+    "population": 78475,
+    "area_km2": 4.74,
+    "counts": {
+      "cafe": 13,
+      "restaurant": 17,
+      "snack": 3
+    },
+    "profiles": {
+      "coffee": {
+        "factors": {
+          "D": 34.4828,
+          "F": 65.5172,
+          "P": 34.355,
+          "K": 96.5517,
+          "A": 6.8966,
+          "G": 3.4483
+        },
+        "score": 44,
+        "rank": 22,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 15,
+        "competitors_certain": 13,
+        "potential_customers": 62505,
+        "reasons": [
+          "Persaingan: 13 pesaing terpetakan ditambah 4 yang belum pasti (dihitung setengah) (0,2 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 0,9). Ditambah 3 PKL kopi/warkop terdaftar (2024), tidak dihitung dalam skor.",
+          "Kecocokan konsumen: Porsi Usia 15–34 31,8% (rata-rata kota 31,5%)."
+        ],
+        "risks": [
+          "Aksesibilitas lemah: 5 halte terpetakan, 1,7 km jalan utama, pusat wilayah 753 m dari jalan utama.",
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 6 kantor, 1 mal, 28 sekolah."
+        ]
+      },
+      "eatery": {
+        "factors": {
+          "D": 34.4828,
+          "F": 65.5172,
+          "P": 34.355,
+          "K": 100,
+          "A": 6.8966,
+          "G": 3.4483
+        },
+        "score": 45,
+        "rank": 21,
+        "label": "Kurang potensial",
+        "confidence": "Tinggi",
+        "competitors": 27,
+        "competitors_certain": 16,
+        "potential_customers": 62505,
+        "reasons": [
+          "Persaingan: 16 pesaing terpetakan ditambah 21 yang belum pasti (dihitung setengah) (0,4 per 1.000 calon pelanggan setelah koreksi kelengkapan; median kota 2,6). Ditambah 65 PKL makanan & minuman terdaftar (2024), tidak dihitung dalam skor.",
+          "Kecocokan konsumen: Porsi Usia 15–34 31,8% (rata-rata kota 31,5%)."
+        ],
+        "risks": [
+          "Aksesibilitas lemah: 5 halte terpetakan, 1,7 km jalan utama, pusat wilayah 753 m dari jalan utama.",
+          "Pembangkit kunjungan lemah (kampus, kantor, mal, sekolah): 0 kampus, 6 kantor, 1 mal, 28 sekolah."
+        ]
+      }
+    }
+  }
+]
