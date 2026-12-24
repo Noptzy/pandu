@@ -1,0 +1,6 @@
+packages:
+  - apps/web
+allowBuilds:
+  better-sqlite3: false
+  esbuild: false
+  msgpackr-extract: false

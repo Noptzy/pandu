@@ -1,0 +1,20 @@
+{
+	"name": "pandu-fnb",
+	"private": true,
+	"packageManager": "pnpm@11.20.0",
+	"engines": {
+		"node": ">=24.0.0"
+	},
+	"scripts": {
+		"dev": "moon run :dev",
+		"check": "moon run :check",
+		"fix": "moon run :fix",
+		"format": "moon run :format",
+		"test": "moon run :test",
+		"build": "moon run :build"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.11",
+		"@moonrepo/cli": "^2.6.10"
+	}
+}
