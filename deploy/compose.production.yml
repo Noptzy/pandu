@@ -1,0 +1,136 @@
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: 10m
+    max-file: "5"
+
+services:
+  edge:
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "0.3"
+          memory: 128M
+
+  web:
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "0.2"
+          memory: 64M
+
+  api:
+    logging: *logging
+    environment:
+      PANDU_PUBLIC_ORIGIN: ${PANDU_PUBLIC_ORIGIN:?PANDU_PUBLIC_ORIGIN is required, copy deploy/env/production.env.example}
+      PANDU_EXPOSE_DOCS: "false"
+      PANDU_COOKIE_SECURE: ${PANDU_COOKIE_SECURE:-true}
+      PASSWORD_HASHING_SLOTS: ${PASSWORD_HASHING_SLOTS:-1}
+      DATABASE_MAX_CONNECTIONS: ${DATABASE_MAX_CONNECTIONS:-5}
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+
+  worker:
+    logging: *logging
+    environment:
+      PANDU_PUBLIC_ORIGIN: ${PANDU_PUBLIC_ORIGIN:?PANDU_PUBLIC_ORIGIN is required, copy deploy/env/production.env.example}
+    deploy:
+      resources:
+        limits:
+          cpus: "0.2"
+          memory: 64M
+
+  postgres:
+    command:
+      - postgres
+      - -c
+      - shared_buffers=384MB
+      - -c
+      - effective_cache_size=1GB
+      - -c
+      - max_connections=25
+      - -c
+      - work_mem=4MB
+      - -c
+      - log_min_duration_statement=500
+    shm_size: 256m
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "0.7"
+          memory: 1536M
+
+  valkey:
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "0.2"
+          memory: 192M
+
+  backup:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    entrypoint: ["sh", "/backup/schedule.sh", "86400", "/backup/backup.sh"]
+    environment:
+      PGHOST: postgres
+      PGUSER: pandu_backup
+      PGPASSWORD: ${BACKUP_DB_PASSWORD:?BACKUP_DB_PASSWORD is required, copy deploy/env/production.env.example}
+      PGDATABASE: ${POSTGRES_DB}
+      BACKUP_HEARTBEAT_URL: ${BACKUP_HEARTBEAT_URL:-}
+    volumes:
+      - ./backup:/backup:ro
+      - backup-data:/backups
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - app
+      - data
+    restart: unless-stopped
+    logging: *logging
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 256M
+
+  offsite:
+    image: rclone/rclone:1.76.1@sha256:62dae32d3bf7a5d665b6bdb184ae8a154f94a4ef3481de0172d9f25768166134
+    profiles:
+      - offsite
+    entrypoint: ["sh", "/backup/schedule.sh", "3600", "/backup/offsite.sh"]
+    env_file:
+      - path: ${PANDU_OFFSITE_ENV_FILE:-env/offsite.env}
+        required: false
+    volumes:
+      - ./backup:/backup:ro
+      - backup-data:/backups:ro
+    networks:
+      - app
+    restart: unless-stopped
+    logging: *logging
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        limits:
+          cpus: "0.3"
+          memory: 192M
+
+volumes:
+  backup-data:
