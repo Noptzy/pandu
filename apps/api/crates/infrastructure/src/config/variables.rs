@@ -1,0 +1,17 @@
+pub const API_ADDR: &str = "PANDU_API_ADDR";
+pub const DATABASE_URL: &str = "DATABASE_URL";
+pub const DATABASE_MAX_CONNECTIONS: &str = "DATABASE_MAX_CONNECTIONS";
+pub const VALKEY_URL: &str = "VALKEY_URL";
+pub const PUBLIC_ORIGIN: &str = "PANDU_PUBLIC_ORIGIN";
+pub const EXPOSE_DOCS: &str = "PANDU_EXPOSE_DOCS";
+pub const COOKIE_SECURE: &str = "PANDU_COOKIE_SECURE";
+pub const HASHING_SLOTS: &str = "PASSWORD_HASHING_SLOTS";
+pub const SEED_DIR: &str = "PANDU_SEED_DIR";
+pub const SMTP_URL: &str = "SMTP_URL";
+pub const EMAIL_ALLOW_PLAIN_SMTP: &str = "EMAIL_ALLOW_PLAIN_SMTP";
+pub const EMAIL_FROM: &str = "EMAIL_FROM";
+pub const EMAIL_API_URL: &str = "EMAIL_API_URL";
+pub const EMAIL_API_KEY: &str = "EMAIL_API_KEY";
+pub const GEMINI_API_KEY: &str = "GEMINI_API_KEY";
+pub const GEMINI_MODELS: &str = "GEMINI_MODELS";
+pub const LOG_FILTER: &str = "RUST_LOG";
