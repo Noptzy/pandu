@@ -1,0 +1,37 @@
+[package]
+name = "pandu-testkit"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+integration = [
+    "dep:pandu-migration",
+    "dep:sea-orm",
+    "dep:sea-orm-migration",
+    "dep:testcontainers-modules",
+    "dep:thiserror",
+]
+
+[dependencies]
+axum = { workspace = true }
+axum-test = { workspace = true }
+chrono = { workspace = true }
+tokio = { workspace = true }
+uuid = { workspace = true }
+pandu-domain = { workspace = true }
+pandu-application = { workspace = true }
+pandu-presentation = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+pandu-migration = { path = "../migration", optional = true }
+sea-orm = { workspace = true, optional = true }
+sea-orm-migration = { workspace = true, optional = true }
+testcontainers-modules = { workspace = true, optional = true }
+thiserror = { workspace = true, optional = true }
+

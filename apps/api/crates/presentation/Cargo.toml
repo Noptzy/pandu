@@ -1,0 +1,38 @@
+[package]
+name = "pandu-presentation"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+integration = ["pandu-infrastructure/integration", "pandu-testkit/integration"]
+
+[dependencies]
+pandu-domain = { workspace = true }
+pandu-application = { workspace = true }
+pandu-infrastructure = { workspace = true }
+axum = { workspace = true }
+chrono = { workspace = true }
+futures = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tower = { workspace = true }
+tower-http = { workspace = true }
+tracing = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+utoipa-scalar = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+pandu-bootstrap = { path = "../bootstrap" }
+pandu-testkit = { workspace = true }
+axum-test = { workspace = true }
+tokio = { workspace = true, features = ["test-util"] }
+tracing-subscriber = { workspace = true }
+sea-orm = { workspace = true }

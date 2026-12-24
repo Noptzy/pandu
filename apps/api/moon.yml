@@ -1,0 +1,93 @@
+$schema: https://moonrepo.dev/schemas/project.json
+layer: application
+language: rust
+
+fileGroups:
+  sources:
+    - crates/**/*
+    - Cargo.toml
+    - Cargo.lock
+    - rust-toolchain.toml
+
+tasks:
+  dev:
+    command: cargo
+    args:
+      - run
+      - -p
+      - pandu-api
+    inputs:
+      - '@globs(sources)'
+    options:
+      runInCI: false
+      cache: false
+      persistent: true
+  worker:
+    command: cargo
+    args:
+      - run
+      - -p
+      - pandu-worker
+    inputs:
+      - '@globs(sources)'
+    options:
+      runInCI: false
+      cache: false
+      persistent: true
+  build:
+    command: cargo
+    args:
+      - build
+      - --workspace
+    inputs:
+      - '@globs(sources)'
+    options:
+      runInCI: true
+  test:
+    command: cargo
+    args:
+      - test
+      - --workspace
+    inputs:
+      - '@globs(sources)'
+    options:
+      runInCI: true
+  format-check:
+    script: cargo fmt -p pandu-domain --check && cargo fmt -p pandu-application --check && cargo fmt -p pandu-infrastructure --check && cargo fmt -p pandu-presentation --check && cargo fmt -p pandu-api --check && cargo fmt -p pandu-worker --check && cargo fmt -p pandu-migration --check && cargo fmt -p pandu-bootstrap --check && cargo fmt -p pandu-testkit --check
+    inputs:
+      - '@globs(sources)'
+    options:
+      runInCI: true
+  lint:
+    command: cargo
+    args:
+      - clippy
+      - --all-targets
+      - --
+      - -D
+      - warnings
+    inputs:
+      - '@globs(sources)'
+    options:
+      runInCI: true
+  check:
+    deps:
+      - ~:format-check
+      - ~:lint
+    options:
+      runInCI: true
+  format:
+    script: cargo fmt -p pandu-domain && cargo fmt -p pandu-application && cargo fmt -p pandu-infrastructure && cargo fmt -p pandu-presentation && cargo fmt -p pandu-api && cargo fmt -p pandu-worker && cargo fmt -p pandu-migration && cargo fmt -p pandu-bootstrap && cargo fmt -p pandu-testkit
+    options:
+      runInCI: false
+      cache: false
+  fix:
+    command: cargo
+    args:
+      - clippy
+      - --fix
+      - --allow-dirty
+      - --allow-staged
+    options:
+      runInCI: false
+      cache: false

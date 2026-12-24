@@ -1,0 +1,13 @@
+**
+!apps/api
+**/target
+**/node_modules
+**/dist
+**/coverage
+**/test-results
+**/.env
+**/.env.*
+**/*.env
+**/*.pem
+**/*.key
+**/*.dump

@@ -1,0 +1,74 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/domain",
+    "crates/application",
+    "crates/infrastructure",
+    "crates/presentation",
+    "crates/api",
+    "crates/worker",
+    "crates/migration",
+    "crates/bootstrap",
+    "crates/testkit",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+module_name_repetitions = "allow"
+
+[workspace.lints.cargo]
+unused_dependencies = "allow"
+unused_workspace_dependencies = "allow"
+
+[workspace.dependencies]
+pandu-domain = { path = "crates/domain" }
+pandu-application = { path = "crates/application" }
+pandu-infrastructure = { path = "crates/infrastructure" }
+pandu-presentation = { path = "crates/presentation" }
+pandu-testkit = { path = "crates/testkit" }
+
+argon2 = { version = "^0.6.0", features = ["rand_core"] }
+axum = "^0.8.9"
+axum-test = "^21.1.0"
+base64 = "^0.22.1"
+calamine = { version = "^0.40.0", features = ["chrono"] }
+chrono = { version = "^0.4.46", features = ["serde"] }
+csv = "^1.4.0"
+fred = { version = "^10.1.0", features = ["i-scripts"] }
+futures = "^0.3.34"
+rand = "^0.10.5"
+reqwest = { version = "^0.13.5", default-features = false, features = ["rustls", "json"] }
+sea-orm = { version = "^1.1.20", default-features = false, features = ["sqlx-postgres", "runtime-tokio-rustls", "macros", "with-chrono", "with-uuid", "with-json"] }
+sea-orm-migration = { version = "^1.1.20", features = ["runtime-tokio-rustls", "sqlx-postgres"] }
+serde = { version = "^1.0.230", features = ["derive"] }
+serde_json = "^1.0.157"
+sha2 = "^0.10.9"
+testcontainers-modules = { version = "^0.16.0", features = ["postgres", "valkey"] }
+thiserror = "^2.0.21"
+tokio = { version = "^1.54.2", features = ["full"] }
+tower = { version = "^0.5.3", features = ["timeout", "util"] }
+tower-http = { version = "^0.7.1", features = ["trace", "timeout", "limit", "cors", "compression-gzip", "compression-br", "request-id", "catch-panic"] }
+tracing = "^0.1.45"
+tracing-subscriber = { version = "^0.3.24", features = ["json", "env-filter"] }
+utoipa = { version = "^6.0.0", features = ["axum_extras", "chrono", "uuid"] }
+utoipa-axum = "^0.3.0"
+utoipa-scalar = { version = "^0.4.0", features = ["axum"] }
+uuid = { version = "^1.29.3", features = ["v4", "v7", "serde"] }
+zip = { version = "^9.1", default-features = false, features = ["deflate"] }
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
