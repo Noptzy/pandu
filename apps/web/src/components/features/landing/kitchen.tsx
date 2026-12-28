@@ -2,7 +2,7 @@ import { ButtonLink } from "@web/components/ui"
 import { cn } from "@web/libs/clsx"
 import type { ReactElement } from "react"
 import { KITCHEN_ROWS } from "./kitchen-rows.ts"
-import { SECTION, SECTION_TEXT, SECTION_TITLE, WRAP } from "./landing-classes.ts"
+import { CARD, LIME_CTA, SECTION, SECTION_TEXT, SECTION_TITLE, WRAP } from "./landing-classes.ts"
 import { SECTION_IDS } from "./section-ids.ts"
 
 const HEAD =
@@ -13,7 +13,7 @@ const CELL =
 
 const NAME = "border-b border-border py-[17px] text-left font-semibold whitespace-nowrap"
 
-const PLAN = "text-[20px] font-semibold tracking-[-.01em] text-accent max-[640px]:text-[15px]"
+const PLAN = "text-[20px] font-extrabold tracking-[-.01em] text-text max-[640px]:text-[15px]"
 
 const SKIPPED = "text-[16px] font-medium tracking-normal text-text-faint max-[640px]:text-[14px]"
 
@@ -36,43 +36,53 @@ export function Kitchen(): ReactElement {
 					Impor catatan penjualanmu. PANDU menghitung menu mana yang perlu dibuat besok dan berapa
 					porsinya, supaya tidak kehabisan dan tidak terbuang.
 				</p>
-				<ButtonLink to="/daftar" size="lg" className="mt-6">
+				<ButtonLink to="/daftar" size="lg" className={cn("mt-6", LIME_CTA)}>
 					Coba dengan menumu
 				</ButtonLink>
 			</div>
-			<table className="w-full border-collapse text-[16px] max-[640px]:text-[14px]">
-				<caption className="caption-bottom pt-3 text-left text-[13px] text-text-faint">
-					Contoh dari usaha rekaan, Kopi Senja
-				</caption>
-				<thead>
-					<tr>
-						<th scope="col" className={HEAD}>
-							Menu
-						</th>
-						<th scope="col" className={HEAD}>
-							Laku per hari
-						</th>
-						<th scope="col" className={HEAD}>
-							Sisa stok
-						</th>
-						<th scope="col" className={HEAD}>
-							Buat besok
-						</th>
-					</tr>
-				</thead>
-				<tbody>
-					{KITCHEN_ROWS.map((row) => (
-						<tr key={row.name}>
-							<th scope="row" className={cn(NAME, !row.isMade && "font-medium text-text-faint")}>
-								{row.name}
+			<div className={cn(CARD, "p-7 max-[640px]:p-4")}>
+				<table className="w-full border-collapse text-[16px] max-[640px]:text-[14px]">
+					<caption className="caption-bottom pt-3 text-left text-[13px] text-text-faint">
+						Contoh dari usaha rekaan, Kopi Senja
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col" className={HEAD}>
+								Menu
 							</th>
-							<td className={cn(CELL, !row.isMade && "text-text-faint")}>{row.daily}</td>
-							<td className={cn(CELL, !row.isMade && "text-text-faint")}>{row.stock}</td>
-							<td className={cn(CELL, PLAN, !row.isMade && SKIPPED)}>{row.plan}</td>
+							<th scope="col" className={HEAD}>
+								Laku per hari
+							</th>
+							<th scope="col" className={HEAD}>
+								Sisa stok
+							</th>
+							<th scope="col" className={HEAD}>
+								Buat besok
+							</th>
 						</tr>
-					))}
-				</tbody>
-			</table>
+					</thead>
+					<tbody>
+						{KITCHEN_ROWS.map((row) => (
+							<tr key={row.name}>
+								<th scope="row" className={cn(NAME, !row.isMade && "font-medium text-text-faint")}>
+									<img
+										src={row.photo}
+										alt=""
+										width={40}
+										height={40}
+										loading="lazy"
+										className="mr-3 inline-block size-10 rounded-full object-cover align-middle max-[640px]:hidden"
+									/>
+									{row.name}
+								</th>
+								<td className={cn(CELL, !row.isMade && "text-text-faint")}>{row.daily}</td>
+								<td className={cn(CELL, !row.isMade && "text-text-faint")}>{row.stock}</td>
+								<td className={cn(CELL, PLAN, !row.isMade && SKIPPED)}>{row.plan}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</div>
 		</section>
 	)
 }
