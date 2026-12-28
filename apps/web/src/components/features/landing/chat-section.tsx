@@ -32,7 +32,7 @@ export function ChatSection(): ReactElement {
 				</p>
 				<SuggestionList questions={EXAMPLES} onPick={landingActions.ask} className="mt-6" />
 			</div>
-			<div className="h-[668px] overflow-hidden rounded-[4px_44px_4px_44px] border border-border bg-surface max-[640px]:h-[820px] max-[640px]:rounded-[4px_32px_4px_32px]">
+			<div className="h-[668px] overflow-hidden rounded-[28px] border border-border bg-surface shadow-lg max-[640px]:h-[820px]">
 				<SectionBoundary name="landing-chat" failedText="Asisten belum bisa dimuat." pending={null}>
 					<LandingChat />
 				</SectionBoundary>

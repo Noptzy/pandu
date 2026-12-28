@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router"
 import { Brand, ButtonLink, ThemeToggle } from "@web/components/ui"
 import { cn } from "@web/libs/clsx"
 import type { ReactElement } from "react"
+import { LIME_CTA, PILL } from "./landing-classes.ts"
 import { LANDING_NAV_LINKS } from "./section-ids.ts"
 import { useScrolled } from "./use-scrolled.ts"
 
@@ -32,10 +33,10 @@ export function LandingNav(): ReactElement {
 			</nav>
 			<div className="ml-auto flex items-center gap-1.5">
 				<ThemeToggle />
-				<ButtonLink to="/masuk" variant="ghost">
+				<ButtonLink to="/masuk" variant="ghost" className={PILL}>
 					Masuk
 				</ButtonLink>
-				<ButtonLink to="/peta" variant="primary">
+				<ButtonLink to="/peta" variant="primary" className={LIME_CTA}>
 					Buka peta
 				</ButtonLink>
 			</div>
