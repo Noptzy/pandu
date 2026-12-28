@@ -1,4 +1,4 @@
-import { screen, waitFor } from "@testing-library/react"
+import { screen, waitFor, within } from "@testing-library/react"
 import userEvent from "@testing-library/user-event"
 import { setupApiServer } from "@web/test-utils/api-server.ts"
 import { mockServerError } from "@web/test-utils/auth-server.ts"
@@ -42,6 +42,16 @@ describe("Hero", () => {
 		expect(landingStore.get().areaId).toBe(Number(first?.getAttribute("data-area")))
 		await user.click(screen.getByRole("radio", { name: "Warung makan" }))
 		expect(landingStore.get().profile).toBe("makan")
+	})
+
+	it("memilih kecamatan dari kartu peringkat teratas", async () => {
+		const user = await mount()
+		const card = screen.getByRole("heading", { name: "Peringkat teratas" })
+			.parentElement as HTMLElement
+		const [top] = await within(card).findAllByRole("button")
+		await user.click(top as HTMLElement)
+		expect(top).toHaveAttribute("aria-pressed", "true")
+		expect(landingStore.get().areaId).not.toBeNull()
 	})
 
 	it("tetap menawarkan peta saat skor gagal dimuat", async () => {
