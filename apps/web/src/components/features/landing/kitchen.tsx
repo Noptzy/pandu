@@ -11,7 +11,8 @@ const HEAD =
 const CELL =
 	"border-b border-border py-[17px] pl-4 text-right whitespace-nowrap text-text-muted max-[640px]:pl-2"
 
-const NAME = "border-b border-border py-[17px] text-left font-semibold whitespace-nowrap"
+const NAME =
+	"border-b border-border py-[17px] text-left font-semibold whitespace-nowrap max-[360px]:whitespace-normal"
 
 const PLAN = "text-[20px] font-extrabold tracking-[-.01em] text-text max-[640px]:text-[15px]"
 

@@ -87,3 +87,8 @@
 		scroll-behavior: smooth;
 	}
 }
+
+/* Di layar sempit teks contoh turun ke baris kedua, bukan terpotong. */
+:root:has([data-landing]) textarea:placeholder-shown {
+	field-sizing: content;
+}
