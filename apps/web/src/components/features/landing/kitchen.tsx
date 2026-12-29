@@ -30,15 +30,20 @@ export function Kitchen(): ReactElement {
 		>
 			<div className="min-[1001px]:order-1">
 				<h2 id="produksi-judul" className={SECTION_TITLE}>
-					Sudah buka? Tahu besok harus masak berapa
+					Jam ramai sudah habis, pas tutup malah sisa?
 				</h2>
 				<p className={SECTION_TEXT}>
-					Impor catatan penjualanmu. PANDU menghitung menu mana yang perlu dibuat besok dan berapa
-					porsinya, supaya tidak kehabisan dan tidak terbuang.
+					Biasanya karena porsinya masih dikira-kira. Catat jualanmu, atau impor kalau sudah punya
+					catatannya. PANDU lalu menunjukkan menu mana yang didahulukan dan berapa porsi untuk
+					besok. Kamu yang tentukan mau kejar apa: paling laku, paling untung, atau paling hemat
+					modal.
 				</p>
 				<ButtonLink to="/daftar" size="lg" className={cn("mt-6", LIME_CTA)}>
-					Coba dengan menumu
+					Hitung porsi menumu
 				</ButtonLink>
+				<p className="mt-3 text-[13px] text-text-faint">
+					Gratis. Daftarnya cuma dua langkah: data dirimu, lalu usahamu.
+				</p>
 			</div>
 			<div className={cn(CARD, "p-7 max-[640px]:p-4")}>
 				<table className="w-full border-collapse text-[16px] max-[640px]:text-[14px]">
@@ -82,6 +87,9 @@ export function Kitchen(): ReactElement {
 						))}
 					</tbody>
 				</table>
+				<p className="mt-3 rounded-[18px] bg-accent-soft px-4 py-3 text-[14px]">
+					Dimsum Ayam masih sisa 46. Besok tidak usah bikin dulu.
+				</p>
 			</div>
 		</section>
 	)

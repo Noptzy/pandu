@@ -13,7 +13,7 @@ describe("Kitchen", () => {
 				.getAllByRole("rowheader")
 				.map((cell) => cell.textContent),
 		).toEqual(KITCHEN_ROWS.map((row) => row.name))
-		expect(screen.getByRole("link", { name: "Coba dengan menumu" })).toHaveAttribute(
+		expect(screen.getByRole("link", { name: "Hitung porsi menumu" })).toHaveAttribute(
 			"href",
 			"/daftar",
 		)
