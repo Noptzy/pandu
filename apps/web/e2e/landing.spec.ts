@@ -3,7 +3,7 @@ import { COMPARE_QUESTION, chatLog, expectComparisonAnswer } from "./support/ass
 import { detailTitle } from "./support/peta.ts"
 import { expect, expectTheme as expectRootTheme, test } from "./support/test.ts"
 
-const HERO_TITLE = "Sebelum sewa tempat, cek dulu peta F&B Bandung"
+const HERO_TITLE = "Sebelum bayar sewa, cek dulu skor kecamatanmu"
 const PHONE_VIEWPORT = { width: 375, height: 812 }
 const SCHEMES = ["light", "dark"] as const
 
@@ -44,7 +44,7 @@ test.describe("halaman depan", () => {
 		await openLanding(page)
 
 		await expect(page.getByRole("heading", { level: 1, name: HERO_TITLE })).toBeVisible()
-		const openMap = page.getByRole("link", { name: "Buka peta Bandung" }).first()
+		const openMap = page.getByRole("link", { name: "Cek skor kecamatan" }).first()
 		await expect(openMap).toBeVisible()
 		await expect(openMap).toHaveAttribute("href", "/peta")
 		await expect(page.getByRole("link", { name: "Daftar gratis" }).first()).toBeVisible()

@@ -2,9 +2,9 @@ import { Icon } from "@web/components/ui"
 import type { ReactElement } from "react"
 
 const HIGHLIGHTS = [
-	{ icon: "map", title: "Peta skor", text: "30 kecamatan, dinilai dari enam faktor." },
-	{ icon: "chat", title: "Tanya asisten", text: "Jawabannya memakai angka yang sama." },
-	{ icon: "pot", title: "Rencana produksi", text: "Porsi besok dari catatan penjualanmu." },
+	{ icon: "map", title: "Bukan cuma kira-kira", text: "Tiap kecamatan dilihat dari enam hal." },
+	{ icon: "chat", title: "Tanya saja", text: "Jawabannya sama dengan angka di peta." },
+	{ icon: "pot", title: "Masak secukupnya", text: "Dihitung dari jualanmu sendiri." },
 ] as const
 
 export function Highlights(): ReactElement {

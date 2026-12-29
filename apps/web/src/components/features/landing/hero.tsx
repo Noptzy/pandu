@@ -10,34 +10,41 @@ import { ScoreStrip } from "./score-strip.tsx"
 import { useHero } from "./use-hero.ts"
 
 const CARDS =
-	"mt-14 grid grid-cols-[minmax(0,.82fr)_minmax(0,1.2fr)_minmax(0,.98fr)] items-center gap-5 max-[1000px]:mx-auto max-[1000px]:max-w-[560px] max-[1000px]:grid-cols-1 max-[640px]:mt-10"
+	"mt-6 grid grid-cols-[minmax(0,.82fr)_minmax(0,1.2fr)_minmax(0,.98fr)] items-center gap-5 max-[1000px]:mx-auto max-[1000px]:max-w-[560px] max-[1000px]:grid-cols-1"
 
 export function Hero(): ReactElement {
 	const view = useHero()
 	return (
 		<section className={cn(WRAP, "pt-32 text-center max-[640px]:pt-[92px]")}>
 			<h1 className="mx-auto max-w-[1000px] text-[clamp(38px,5.4vw,70px)] leading-[1.04] font-extrabold tracking-[-.045em]">
-				Sebelum sewa tempat, cek dulu{" "}
+				Sebelum bayar sewa, cek dulu{" "}
 				<mark className="rounded-[14px] bg-(--lime) box-decoration-clone px-2.5 text-(--lime-ink) max-[640px]:rounded-[10px] max-[640px]:px-1.5">
-					peta F&amp;B
-				</mark>{" "}
-				Bandung
+					skor kecamatanmu
+				</mark>
 			</h1>
 			<p className="mx-auto mt-6 mb-7 max-w-[56ch] text-[18px] leading-[29px] text-text-muted max-[640px]:mt-4 max-[640px]:text-[16px] max-[640px]:leading-[25px]">
-				PANDU menilai 30 kecamatan untuk kedai kopi dan warung makan, dari 5.775 titik kafe,
-				restoran, dan kedai camilan. Gratis, tanpa akun.
+				Tempat ramai belum tentu cocok buat usahamu. PANDU sudah menilai 30 kecamatan di Bandung
+				untuk kedai kopi dan warung makan, pakai data 5.775 tempat makan dan minum. Sudah buka?
+				Sekalian hitung besok masak berapa.
 			</p>
 			<div className="mx-auto max-w-[580px] text-left">
 				<AskBox />
 			</div>
 			<div className={cn(CTA_ROW, "mt-4 justify-center")}>
 				<ButtonLink to="/peta" variant="primary" size="lg" className={LIME_CTA}>
-					Buka peta Bandung
+					Cek skor kecamatan
 				</ButtonLink>
 				<ButtonLink to="/daftar" size="lg" className={PILL}>
 					Daftar gratis
 				</ButtonLink>
 			</div>
+			<p className="mt-3 text-[13px] text-text-faint">
+				Mau lihat-lihat dulu? Silakan, tidak usah daftar. Akun baru perlu kalau mau menyimpan atau
+				hitung porsi.
+			</p>
+			<p className="mt-14 text-[20px] font-extrabold tracking-[-.02em] max-[640px]:mt-10 max-[640px]:text-[18px]">
+				Coba tebak, kecamatanmu peringkat berapa? Klik petanya.
+			</p>
 			<div className={cn(CARDS, "text-left")}>
 				<RankCard
 					areas={view.top}

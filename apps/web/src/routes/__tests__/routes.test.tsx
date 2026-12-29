@@ -16,7 +16,7 @@ setupApiServer()
 const COLD_ROUTE_LOAD_MS = 5000
 
 const pages = [
-	["/", "Sebelum sewa tempat, cek dulu peta F&B Bandung"],
+	["/", "Sebelum bayar sewa, cek dulu skor kecamatanmu"],
 	["/peta", "Peta F&B Kota Bandung"],
 	["/masuk", "Masuk ke PANDU"],
 	["/daftar", "Buat akun PANDU"],

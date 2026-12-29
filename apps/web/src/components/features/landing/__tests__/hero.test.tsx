@@ -23,9 +23,12 @@ describe("Hero", () => {
 	it("menampilkan satu judul utama dan dua ajakan", async () => {
 		await mount()
 		expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-			"Sebelum sewa tempat, cek dulu peta F&B Bandung",
+			"Sebelum bayar sewa, cek dulu skor kecamatanmu",
 		)
-		expect(screen.getByRole("link", { name: "Buka peta Bandung" })).toHaveAttribute("href", "/peta")
+		expect(screen.getByRole("link", { name: "Cek skor kecamatan" })).toHaveAttribute(
+			"href",
+			"/peta",
+		)
 		expect(screen.getByRole("link", { name: "Daftar gratis" })).toHaveAttribute("href", "/daftar")
 	})
 
@@ -58,6 +61,6 @@ describe("Hero", () => {
 		mockServerError("get", "/api/areas")
 		await mount()
 		await waitFor(() => expect(screen.getByText(STRIP_COPY.failed)).toBeVisible())
-		expect(screen.getByRole("link", { name: "Buka peta Bandung" })).toBeVisible()
+		expect(screen.getByRole("link", { name: "Cek skor kecamatan" })).toBeVisible()
 	})
 })
