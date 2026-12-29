@@ -9,7 +9,7 @@ export function AskBox(): ReactElement {
 		<form
 			aria-label="Tanya asisten PANDU"
 			onSubmit={view.submit}
-			className="flex items-center gap-3 rounded-[16px] border border-border-strong bg-surface py-2.5 pr-2.5 pl-3 shadow-[0_1px_2px_var(--shade)] [transition:border-color_160ms_ease,box-shadow_160ms_ease] focus-within:border-accent focus-within:shadow-[0_0_0_3px_var(--accent-soft)]"
+			className="flex items-center gap-3 rounded-[32px] border border-border-strong bg-surface py-2.5 pr-2.5 pl-3 shadow-lg [transition:border-color_160ms_ease,box-shadow_160ms_ease] focus-within:border-accent focus-within:shadow-[0_0_0_3px_var(--accent-soft)]"
 		>
 			<span aria-hidden="true">
 				<OrbFace {...view.orbProps} />

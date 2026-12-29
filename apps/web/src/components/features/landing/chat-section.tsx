@@ -27,12 +27,12 @@ export function ChatSection(): ReactElement {
 					Bingung pilih yang mana? Tanya saja
 				</h2>
 				<p className={SECTION_TEXT}>
-					Asisten memakai angka yang sama dengan peta, menunjukkan perbandingannya, dan bertanya
-					dulu sebelum menyimpan apa pun.
+					Tulis saja seperti chat ke teman. Asisten membandingkan kecamatannya, bilang apa yang
+					bagus dan apa yang perlu kamu waspadai. Tidak ada yang disimpan sebelum kamu setuju.
 				</p>
 				<SuggestionList questions={EXAMPLES} onPick={landingActions.ask} className="mt-6" />
 			</div>
-			<div className="h-[668px] overflow-hidden rounded-[4px_44px_4px_44px] border border-border bg-surface max-[640px]:h-[820px] max-[640px]:rounded-[4px_32px_4px_32px]">
+			<div className="h-[668px] overflow-hidden rounded-[28px] bg-surface shadow-lg max-[640px]:h-[820px] [&_.border-accent-line]:border-transparent">
 				<SectionBoundary name="landing-chat" failedText="Asisten belum bisa dimuat." pending={null}>
 					<LandingChat />
 				</SectionBoundary>

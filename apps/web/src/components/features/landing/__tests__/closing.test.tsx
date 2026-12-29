@@ -5,7 +5,7 @@ import { Closing } from "../closing.tsx"
 
 afterEach(() => document.documentElement.classList.remove("dark"))
 
-const TITLE = "Punya tiga lokasi incaran? Bandingkan dulu sebelum tanda tangan sewa"
+const TITLE = "Sudah naksir tiga lokasi? Bandingkan dulu sebelum tanda tangan sewa"
 
 describe.each(["light", "dark"])("Closing in %s mode", (mode) => {
 	it("renders the closing title with both calls to action", async () => {
@@ -19,7 +19,7 @@ describe.each(["light", "dark"])("Closing in %s mode", (mode) => {
 describe("Closing", () => {
 	it("links to the map and to registration", async () => {
 		renderInRouter(<Closing />)
-		expect(await screen.findByRole("link", { name: "Buka peta Bandung" })).toHaveAttribute(
+		expect(await screen.findByRole("link", { name: "Bandingkan kecamatan" })).toHaveAttribute(
 			"href",
 			"/peta",
 		)

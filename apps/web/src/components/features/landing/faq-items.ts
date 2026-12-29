@@ -9,25 +9,31 @@ export const FAQ_ITEMS: readonly FaqItem[] = [
 		id: "akun",
 		question: "Perlu akun untuk melihat peta?",
 		answer:
-			"Tidak. Peta, skor, dan asisten bisa dipakai tanpa akun. Akun dipakai untuk menyimpan area incaran dan menyusun produksi harian.",
+			"Tidak perlu. Peta, skor, dan asisten bebas dipakai. Akun baru dibutuhkan kalau kamu mau menyimpan area incaran atau menyusun produksi harian.",
 	},
 	{
 		id: "skor",
 		question: "Seberapa bisa dipercaya skornya?",
 		answer:
-			"Skor membandingkan kecamatan satu dengan yang lain di Bandung, lengkap dengan tingkat keyakinan datanya. Pakai untuk memilih beberapa calon, lalu cek langsung ke lokasi.",
+			"Anggap sebagai saringan awal. Skor membandingkan satu kecamatan dengan yang lain di Bandung, lengkap dengan tingkat keyakinan datanya. Pilih beberapa yang bagus, lalu tetap datangi lokasinya.",
+	},
+	{
+		id: "penjualan",
+		question: "Belum pernah catat penjualan, bisa pakai?",
+		answer:
+			"Bisa, mulai saja dari sekarang. Catat satu per satu, atau impor berkas CSV dan Excel kalau sudah ada. Porsi baru bisa dihitung setelah ada penjualan yang tercatat.",
 	},
 	{
 		id: "asisten",
 		question: "Apakah asisten bisa mengubah dataku sendiri?",
 		answer:
-			"Tidak. Sebelum menyimpan atau menghapus apa pun, asisten bertanya dulu dan menunggu kamu menekan tombolnya.",
+			"Tidak bisa. Sebelum menyimpan atau menghapus apa pun, asisten tanya dulu dan menunggu kamu menekan tombolnya.",
 	},
 	{
 		id: "gratis",
 		question: "Kenapa gratis?",
 		answer:
-			"PANDU dibuat untuk membantu UMKM Bandung memulai dengan data. Tidak ada paket berbayar dan tidak ada masa uji coba yang habis.",
+			"Karena PANDU memang dibuat untuk bantu UMKM Bandung mulai pakai data. Tidak ada paket berbayar, tidak ada masa coba yang habis.",
 	},
 ]
 

@@ -68,7 +68,7 @@ describe("LandingNav", () => {
 		expect(screen.getByRole("button", { name: "Ganti ke mode terang" })).toBeInTheDocument()
 	})
 
-	it("transparan di puncak halaman dan berlatar setelah tergulir", async () => {
+	it("memudarkan halaman dan memberi bayangan pada kapsul setelah tergulir", async () => {
 		renderInRouter(<LandingNav />)
 		const header = await screen.findByRole("banner")
 		expect(header).toHaveAttribute("data-scrolled", "false")
@@ -77,7 +77,10 @@ describe("LandingNav", () => {
 			window.dispatchEvent(new Event("scroll"))
 		})
 		expect(header).toHaveAttribute("data-scrolled", "true")
-		expect(header).toHaveClass("data-[scrolled=true]:bg-background")
+		expect(header.previousElementSibling).toHaveAttribute("data-scrolled", "true")
+		expect(screen.getByRole("navigation", { name: "Utama" })).toHaveClass(
+			"group-data-[scrolled=true]:shadow-lg",
+		)
 	})
 
 	it("dapat dijangkau dengan papan ketik sesuai urutan baca", async () => {

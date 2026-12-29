@@ -1,11 +1,13 @@
 import { keepPreviousData, useQuery } from "@tanstack/react-query"
 import { useSelector } from "@tanstack/react-store"
+import { topAreas } from "@web/components/features/area-shapes/shape-view.ts"
 import {
 	AREA_PROFILE,
 	type AreaProfile,
 	areaDetailQueryOptions,
 	areaListQueryOptions,
 } from "@web/libs/api"
+import { formatWhole } from "@web/utils/number-format.ts"
 import { landingActions, landingStore } from "./landing-store.ts"
 import { firstAreaId, toScoreStrip, waitingStrip } from "./score-strip-view.ts"
 
@@ -37,6 +39,11 @@ export function useHero() {
 		setProfile: landingActions.setProfile,
 		areaId,
 		pickArea: landingActions.pickArea,
+		top: topAreas(areas.data ?? [], 3, mode).map((area) => ({
+			id: area.id,
+			name: area.name,
+			score: formatWhole(area.score),
+		})),
 		strip: detail.data
 			? toScoreStrip(detail.data, areas.data?.length ?? 0)
 			: waitingStrip(areas.isError || detail.isError),
