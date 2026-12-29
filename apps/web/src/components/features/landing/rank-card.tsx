@@ -1,17 +1,14 @@
-import { cn } from "@web/libs/clsx"
 import type { ReactElement } from "react"
-import { CARD } from "./landing-classes.ts"
 
 type RankCardProps = {
 	areas: readonly { id: number; name: string; score: string }[]
 	value: number | null
 	onPick: (id: number) => void
-	className?: string
 }
 
 export function RankCard(props: RankCardProps): ReactElement {
 	return (
-		<div className={cn(CARD, "p-5", props.className)}>
+		<div className="p-5">
 			<h2 className="text-[15px] font-bold">Peringkat teratas</h2>
 			<ol className="m-0 mt-3 grid list-none gap-2 p-0">
 				{props.areas.map((area, index) => (

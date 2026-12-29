@@ -9,8 +9,10 @@ import { RankCard } from "./rank-card.tsx"
 import { ScoreStrip } from "./score-strip.tsx"
 import { useHero } from "./use-hero.ts"
 
-const CARDS =
-	"mt-6 grid grid-cols-[minmax(0,.82fr)_minmax(0,1.2fr)_minmax(0,.98fr)] items-center gap-5 max-[1000px]:mx-auto max-[1000px]:max-w-[560px] max-[1000px]:grid-cols-1"
+const PANEL = "mt-6 overflow-clip text-left max-[1000px]:mx-auto max-[1000px]:max-w-[560px]"
+
+const COLUMNS =
+	"grid grid-cols-[minmax(0,.82fr)_minmax(0,1.2fr)_minmax(0,.98fr)] divide-x divide-border max-[1000px]:grid-cols-1 max-[1000px]:divide-x-0 max-[1000px]:divide-y"
 
 export function Hero(): ReactElement {
 	const view = useHero()
@@ -45,33 +47,30 @@ export function Hero(): ReactElement {
 			<p className="mt-14 text-[20px] font-extrabold tracking-[-.02em] max-[640px]:mt-10 max-[640px]:text-[18px]">
 				Coba tebak, kecamatanmu peringkat berapa? Klik petanya.
 			</p>
-			<div className={cn(CARDS, "text-left")}>
-				<RankCard
-					areas={view.top}
-					value={view.areaId}
-					onPick={view.pickArea}
-					className="min-[1001px]:-rotate-2"
-				/>
-				<div className={cn(CARD, "relative z-[1] p-5 max-[640px]:p-3.5")}>
-					<Segmented
-						label="Skor untuk"
-						items={view.profiles}
-						value={view.mode}
-						onChange={view.setProfile}
-						full
-						className="mb-3"
-					/>
-					<AreaPicker
-						label="Peta skor 30 kecamatan Kota Bandung, pilih kecamatan untuk melihat skornya"
-						mode={view.mode}
-						ranks={3}
-						value={view.areaId}
-						onPick={view.pickArea}
-					/>
+			<div className={cn(CARD, PANEL)}>
+				<div className={COLUMNS}>
+					<RankCard areas={view.top} value={view.areaId} onPick={view.pickArea} />
+					<div className="flex flex-col justify-center p-5 max-[640px]:p-3.5">
+						<Segmented
+							label="Skor untuk"
+							items={view.profiles}
+							value={view.mode}
+							onChange={view.setProfile}
+							full
+							className="mb-3"
+						/>
+						<AreaPicker
+							label="Peta skor 30 kecamatan Kota Bandung, pilih kecamatan untuk melihat skornya"
+							mode={view.mode}
+							ranks={3}
+							value={view.areaId}
+							onPick={view.pickArea}
+						/>
+					</div>
+					<ScoreStrip view={view.strip} />
 				</div>
-				<ScoreStrip view={view.strip} />
+				<Highlights />
 			</div>
-			<Highlights />
 		</section>
 	)
 }

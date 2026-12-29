@@ -3,8 +3,7 @@ import type { ReactElement } from "react"
 import type { ScoreStripView } from "./score-strip-view.ts"
 import { SECTION_IDS } from "./section-ids.ts"
 
-const STRIP =
-	"plum scroll-mt-24 rounded-[28px] bg-background p-6 text-text shadow-lg min-[1001px]:rotate-2 max-[640px]:p-5"
+const STRIP = "plum scroll-mt-24 bg-background p-6 text-text max-[640px]:p-5"
 
 export function ScoreStrip(props: { view: ScoreStripView }): ReactElement {
 	const view = props.view
