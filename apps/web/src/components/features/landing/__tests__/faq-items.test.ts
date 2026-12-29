@@ -2,10 +2,11 @@ import { describe, expect, it } from "vitest"
 import { DATA_SOURCES, FAQ_ITEMS } from "../faq-items.ts"
 
 describe("FAQ_ITEMS", () => {
-	it("holds the four questions of the design in order", () => {
+	it("holds the five questions of the design in order", () => {
 		expect(FAQ_ITEMS.map((item) => item.question)).toEqual([
 			"Perlu akun untuk melihat peta?",
 			"Seberapa bisa dipercaya skornya?",
+			"Belum pernah catat penjualan, bisa pakai?",
 			"Apakah asisten bisa mengubah dataku sendiri?",
 			"Kenapa gratis?",
 		])
