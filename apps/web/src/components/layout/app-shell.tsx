@@ -17,7 +17,10 @@ export type AppShellProps = {
 export function AppShell(props: AppShellProps): ReactElement {
 	const shell = useAppShell()
 	return (
-		<div className="min-[861px]:grid min-[861px]:min-h-dvh min-[861px]:grid-cols-[236px_minmax(0,1fr)] min-[861px]:before:fixed min-[861px]:before:inset-y-0 min-[861px]:before:left-0 min-[861px]:before:w-[236px] min-[861px]:before:bg-surface-2 max-[860px]:pb-16">
+		<div
+			data-dashboard=""
+			className="min-[861px]:grid min-[861px]:min-h-dvh min-[861px]:grid-cols-[236px_minmax(0,1fr)] min-[861px]:before:fixed min-[861px]:before:inset-y-0 min-[861px]:before:left-0 min-[861px]:before:w-[236px] min-[861px]:before:bg-surface-2 max-[860px]:pb-16"
+		>
 			<header className="sticky top-0 z-[32] flex min-[861px]:pointer-events-none min-[861px]:h-dvh min-[861px]:flex-col min-[861px]:border-r min-[861px]:border-border min-[861px]:px-3 min-[861px]:py-4 min-[861px]:*:pointer-events-auto max-[860px]:z-30 max-[860px]:h-14 max-[860px]:items-center max-[860px]:border-b max-[860px]:border-border max-[860px]:bg-background max-[860px]:pr-2 max-[860px]:pl-4">
 				<Link
 					to="/"
