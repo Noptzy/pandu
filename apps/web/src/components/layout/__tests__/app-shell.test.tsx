@@ -43,6 +43,12 @@ describe("AppShell", () => {
 		expect(within(main).getByRole("heading", { name: "Isi halaman" })).toBeInTheDocument()
 	})
 
+	it("marks the shell so the bright dashboard theme applies", async () => {
+		renderShell("/app/ringkasan")
+		const main = await screen.findByRole("main")
+		expect(main.closest("[data-dashboard]")).not.toBeNull()
+	})
+
 	it.each([
 		["/app/ringkasan", "Ringkasan"],
 		["/app/peta", "Peta"],

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router"
 import { ApprovalCard } from "@web/components/features/approval"
-import { Page, PageHead } from "@web/components/layout"
+import { Page, PageHead, PILL } from "@web/components/layout"
 import { ButtonLink } from "@web/components/ui"
 import type { ReactElement } from "react"
 import { AreasCard } from "./ringkasan/_components/areas-card.tsx"
@@ -21,7 +21,7 @@ function SummaryPage(): ReactElement {
 				title={view.name}
 				subtitle={view.today}
 				actions={
-					<ButtonLink icon="upload" {...DESTINATIONS.penjualan}>
+					<ButtonLink icon="upload" className={PILL} {...DESTINATIONS.penjualan}>
 						{SUMMARY_COPY.importSales}
 					</ButtonLink>
 				}
@@ -35,9 +35,9 @@ function SummaryPage(): ReactElement {
 							approval={view.approval}
 							announces
 							onDecided={view.focusAreas}
-							className="rounded-[4px_32px_4px_32px] px-5 py-[18px]"
+							className="rounded-[28px] border-0 px-6 py-5 shadow-lg [&_:is(a,button)]:rounded-full"
 							extra={
-								<ButtonLink variant="ghost" size="sm" {...DESTINATIONS.asisten}>
+								<ButtonLink variant="ghost" size="sm" className={PILL} {...DESTINATIONS.asisten}>
 									{SUMMARY_COPY.reason}
 								</ButtonLink>
 							}

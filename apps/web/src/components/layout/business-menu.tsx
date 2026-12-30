@@ -38,12 +38,12 @@ export function BusinessMenu(props: BusinessMenuProps): ReactElement {
 			label="Menu usaha"
 			placement="top start"
 			triggerLabel={view.triggerLabel}
-			triggerClassName="flex h-12 w-full min-w-0 flex-1 cursor-pointer items-center gap-2.5 rounded-md border-0 bg-transparent pr-2 pl-1.5 text-left [transition:background-color_160ms_ease] hover:bg-surface-3 max-[860px]:w-auto max-[860px]:flex-none max-[860px]:px-1.5"
+			triggerClassName="flex h-12 w-full min-w-0 flex-1 cursor-pointer items-center gap-2.5 rounded-full border-0 bg-transparent pr-3 pl-1.5 text-left [transition:background-color_160ms_ease] hover:bg-surface max-[860px]:w-auto max-[860px]:flex-none max-[860px]:px-1.5"
 			trigger={
 				<>
 					<span
 						aria-hidden="true"
-						className="grid size-8 flex-none place-items-center rounded-leaf bg-lilac text-[12px] font-bold text-lilac-ink"
+						className="grid size-8 flex-none place-items-center rounded-full bg-(--lime) text-[12px] font-bold text-(--lime-ink)"
 					>
 						{view.initials}
 					</span>
