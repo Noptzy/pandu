@@ -27,10 +27,12 @@ export function Page(props: PageProps): ReactElement {
 
 export function PageHead(props: PageHeadProps): ReactElement {
 	return (
-		<div className="mb-5 flex items-center justify-between gap-4 max-[860px]:flex-wrap">
+		<div className="mb-6 flex items-center justify-between gap-4 max-[860px]:flex-wrap">
 			<div>
-				<h2 className="text-[28px] leading-9 font-semibold tracking-[-.022em]">{props.title}</h2>
-				{props.subtitle && <p className="mt-0.5 text-text-muted">{props.subtitle}</p>}
+				<h2 className="text-[32px] leading-10 font-extrabold tracking-[-.035em] max-[860px]:text-[26px] max-[860px]:leading-8">
+					{props.title}
+				</h2>
+				{props.subtitle && <p className="mt-1 text-[15px] text-text-muted">{props.subtitle}</p>}
 			</div>
 			{props.actions && <div className="flex flex-wrap gap-2">{props.actions}</div>}
 		</div>
