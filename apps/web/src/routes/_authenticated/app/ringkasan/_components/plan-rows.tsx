@@ -4,7 +4,7 @@ import type { PlanRow } from "../_data/plan-card.ts"
 
 export function PlanRows(props: { rows: readonly PlanRow[] }): ReactElement {
 	return (
-		<ul className="m-0 grid flex-1 list-none auto-rows-fr px-6 py-0 max-[640px]:px-4">
+		<ul className="m-0 grid flex-1 list-none auto-rows-fr px-7 py-0 max-[640px]:px-4">
 			{props.rows.map((row) => (
 				<li
 					key={row.id}
@@ -18,7 +18,7 @@ export function PlanRows(props: { rows: readonly PlanRow[] }): ReactElement {
 						<small className="block text-[13px] leading-[18px] text-text-faint">{row.detail}</small>
 					</span>
 					<span className="text-right text-[14px] text-text-muted">
-						<b className="text-[24px] leading-7 font-semibold tracking-[-.02em] text-text">
+						<b className="text-[26px] leading-7 font-extrabold tracking-[-.03em] text-text">
 							{row.quantity}
 						</b>{" "}
 						{row.unit}
