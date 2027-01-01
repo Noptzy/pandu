@@ -36,8 +36,14 @@ describe("HeadActions", () => {
 		expect(show("bobot")).toEqual([])
 	})
 
-	it("menahan rencana yang belum siap atau sudah dipakai", () => {
+	it("menahan rencana yang sudah dipakai dan menyembunyikan saat belum siap", () => {
 		show("prioritas", { ...actions(), plan: { isReady: false, isUsed: true, open: vi.fn() } })
 		expect(screen.getByRole("button", { name: "Rencana dipakai" })).toBeDisabled()
+	})
+
+	it("menyembunyikan tombol pakai rencana ketika belum ada menu siap", () => {
+		expect(
+			show("prioritas", { ...actions(), plan: { isReady: false, isUsed: false, open: vi.fn() } }),
+		).toEqual([])
 	})
 })

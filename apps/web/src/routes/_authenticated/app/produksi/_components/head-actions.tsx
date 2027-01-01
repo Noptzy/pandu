@@ -7,7 +7,7 @@ export function HeadActions(props: { page: ProductionPageModel }): ReactElement 
 	const { tab, plan, menu, upload, sample } = props.page
 	return (
 		<>
-			{tab === "prioritas" && (
+			{tab === "prioritas" && (plan.isReady || plan.isUsed) && (
 				<Button variant="primary" isDisabled={!plan.isReady} onPress={plan.open}>
 					{plan.isUsed && <Icon name="check" />}
 					{plan.isUsed && "Rencana dipakai"}

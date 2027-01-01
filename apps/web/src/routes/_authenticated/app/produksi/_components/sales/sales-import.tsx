@@ -1,10 +1,14 @@
-import { Card, CardBody, CardHeader, FilePicker, Icon, Spinner } from "@web/components/ui"
+import { Button, Card, CardBody, CardHeader, FilePicker, Icon, Spinner } from "@web/components/ui"
 import { IMPORT_EXTENSIONS } from "@web/routes/_authenticated/app/produksi/_data/import-file.ts"
+import type { ProductionPageModel } from "@web/routes/_authenticated/app/produksi/_hooks/use-production-page.ts"
 import type { SalesImportModel } from "@web/routes/_authenticated/app/produksi/_hooks/use-sales-import.ts"
 import type { ReactElement } from "react"
 
-export function SalesImport(props: { upload: SalesImportModel }): ReactElement {
-	const { upload } = props
+export function SalesImport(props: {
+	upload: SalesImportModel
+	sample?: ProductionPageModel["sample"]
+}): ReactElement {
+	const { upload, sample } = props
 	return (
 		<Card>
 			<CardHeader
@@ -23,6 +27,18 @@ export function SalesImport(props: { upload: SalesImportModel }): ReactElement {
 					<b className="font-semibold text-text">{upload.pickLabel}</b>
 					<small className="text-[13px]">Maksimal 2 MB. Diperiksa dulu sebelum disimpan.</small>
 				</FilePicker>
+				{sample && (
+					<Button
+						variant="ghost"
+						size="sm"
+						icon="download"
+						isPending={sample.isPreparing}
+						onPress={sample.download}
+						className="justify-self-start"
+					>
+						Unduh contoh CSV
+					</Button>
+				)}
 				{upload.problem && (
 					<p
 						role="alert"

@@ -1,4 +1,5 @@
 import { Button, LoadingLines, StateBox } from "@web/components/ui"
+import type { MenuItem } from "@web/routes/_authenticated/app/produksi/_apis/menu.ts"
 import type { MenuDialogs } from "@web/routes/_authenticated/app/produksi/_hooks/use-menu-dialogs.ts"
 import type { MenuList } from "@web/routes/_authenticated/app/produksi/_hooks/use-menu-list.ts"
 import type { ReactElement } from "react"
@@ -6,7 +7,13 @@ import { LoadFailed } from "../load-failed.tsx"
 import { Pager } from "../pager.tsx"
 import { MenuTable } from "./menu-table.tsx"
 
-type MenuContentProps = { list: MenuList; dialogs: MenuDialogs; onClear: () => void }
+type MenuContentProps = {
+	list: MenuList
+	dialogs: MenuDialogs
+	onClear: () => void
+	onAdjustStock?: (item: MenuItem, delta: number) => void
+	adjustingId?: string | null
+}
 
 export function MenuContent(props: MenuContentProps): ReactElement {
 	const { list, dialogs } = props
@@ -42,7 +49,12 @@ export function MenuContent(props: MenuContentProps): ReactElement {
 	}
 	return (
 		<>
-			<MenuTable rows={list.rows} onEdit={dialogs.edit} />
+			<MenuTable
+				rows={list.rows}
+				onEdit={dialogs.edit}
+				onAdjustStock={props.onAdjustStock}
+				adjustingId={props.adjustingId}
+			/>
 			{list.pager && <Pager {...list.pager} />}
 		</>
 	)

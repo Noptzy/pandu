@@ -39,4 +39,21 @@ describe("SalesImport", () => {
 		setup({ isChecking: true, pickLabel: "Sedang memeriksa file" })
 		expect(screen.getByRole("button", { name: /Sedang memeriksa file/ })).toBeInTheDocument()
 	})
+
+	it("memicu unduh contoh CSV dari kartu impor", async () => {
+		const sample = { download: vi.fn(), isPreparing: false }
+		const upload: SalesImportModel = {
+			pick: vi.fn(),
+			pickLabel: "Pilih file CSV atau Excel",
+			isChecking: false,
+			isSaving: false,
+			problem: null,
+			view: null,
+			save: vi.fn(),
+			cancel: vi.fn(),
+		}
+		render(<SalesImport upload={upload} sample={sample} />)
+		await userEvent.click(screen.getByRole("button", { name: "Unduh contoh CSV" }))
+		expect(sample.download).toHaveBeenCalledOnce()
+	})
 })

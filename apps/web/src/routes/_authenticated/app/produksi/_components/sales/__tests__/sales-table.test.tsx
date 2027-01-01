@@ -46,7 +46,7 @@ describe("SalesTable", () => {
 		const onAdd = vi.fn()
 		open(onAdd)
 		expect(await screen.findByText("Belum ada penjualan")).toBeInTheDocument()
-		await userEvent.click(screen.getByRole("button", { name: "Tambah penjualan" }))
+		await userEvent.click(screen.getByRole("button", { name: "Catat penjualan pertama" }))
 		expect(onAdd).toHaveBeenCalledOnce()
 	})
 
