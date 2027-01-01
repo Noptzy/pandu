@@ -46,6 +46,11 @@ export function PriorityTab(): ReactElement {
 							</Button>
 						</div>
 					)}
+					{view.summary && (
+						<div className="flex flex-wrap items-center justify-between gap-2 border-t border-border bg-surface-2 px-5 py-2.5 text-[13px] text-text-muted">
+							<span>{view.summary}</span>
+						</div>
+					)}
 					<PriorityTable rows={view.rows} onToggle={view.toggle} onRowClick={view.toggleFromRow} />
 				</>
 			)}

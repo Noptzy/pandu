@@ -76,7 +76,11 @@ export function SalesTable(props: { onAdd: () => void }): ReactElement {
 				<StateBox
 					title="Belum ada penjualan"
 					text="Impor file dari kasirmu atau catat satu per satu. Dari sini PANDU tahu menu mana yang paling laku."
-				/>
+				>
+					<Button variant="primary" icon="plus" onPress={props.onAdd}>
+						Catat penjualan pertama
+					</Button>
+				</StateBox>
 			)}
 			{list.status === "ready" && (
 				<>

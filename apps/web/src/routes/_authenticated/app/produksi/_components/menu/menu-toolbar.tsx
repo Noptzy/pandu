@@ -1,15 +1,16 @@
-import { Input, Segmented, Select } from "@web/components/ui"
+import { Input, Select } from "@web/components/ui"
 import {
 	CATEGORY_FILTERS,
 	SORT_OPTIONS,
 } from "@web/routes/_authenticated/app/produksi/_constants/menu-options.ts"
 import type { MenuFilters } from "@web/routes/_authenticated/app/produksi/_hooks/use-menu-filters.ts"
 import type { ReactElement } from "react"
+import { GlideRadioPills } from "../glide-pills.tsx"
 
 export function MenuToolbar(props: { filters: MenuFilters }): ReactElement {
 	const { filters } = props
 	return (
-		<div className="flex flex-wrap items-center gap-2.5 px-5 py-3.5">
+		<div className="flex flex-wrap items-center gap-2.5 px-5 py-3.5 max-[640px]:px-4">
 			<Input
 				label="Cari menu"
 				hideLabel
@@ -18,14 +19,15 @@ export function MenuToolbar(props: { filters: MenuFilters }): ReactElement {
 				placeholder="Cari menu"
 				value={filters.text}
 				onChange={filters.changeText}
-				className="min-w-[200px] max-w-80 flex-1 max-[640px]:max-w-none"
+				className="min-w-[200px] max-w-80 flex-1 max-[640px]:min-w-full max-[640px]:max-w-none"
 			/>
-			<Segmented
+			<GlideRadioPills
 				label="Kategori"
+				layoutId="menu-category-pill"
 				items={CATEGORY_FILTERS}
 				value={filters.category}
 				onChange={filters.changeCategory}
-				className="max-w-full overflow-x-auto [scrollbar-width:none] *:flex-none"
+				className="max-[640px]:grid max-[640px]:grid-cols-3"
 			/>
 			<Select
 				label="Urutkan"

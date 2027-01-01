@@ -32,6 +32,14 @@ export function usePriority() {
 		const isOwnControl = event.target instanceof Element && event.target.closest("button")
 		if (!isOwnControl) toggle(id)
 	}
+	const madeCount = rows.filter((row) => row.isMade).length
+	const skippedCount = rows.length - madeCount
+	const summary =
+		rows.length === 0
+			? ""
+			: skippedCount > 0
+				? `${madeCount} menu perlu dibuat · ${skippedCount} tidak dibuat`
+				: `${madeCount} menu perlu dibuat`
 	return {
 		isLoading: query.isPending,
 		failure: !data && query.isError ? describeFailure(query.error) : null,
@@ -42,6 +50,7 @@ export function usePriority() {
 		isEmpty: data !== undefined && rows.length === 0,
 		hasTable: rows.length > 0,
 		hasNoSales: data !== undefined && rows.length > 0 && data.salesRows === 0,
+		summary,
 		title: data ? `${formatLongDate(data.planDate)}: ${formatCount(data.totalQuantity)} porsi` : "",
 		description: data
 			? `Bobot ${describeWeights(data.preset)}, dari ${data.periodDays} hari penjualan. Klik menu untuk melihat hitungannya.`

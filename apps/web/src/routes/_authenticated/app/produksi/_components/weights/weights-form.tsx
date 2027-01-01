@@ -1,19 +1,21 @@
-import { Button, Card, CardBody, Segmented, Slider, Spinner } from "@web/components/ui"
+import { Button, Card, CardBody, Slider, Spinner } from "@web/components/ui"
 import { WEIGHT_STEP } from "@web/routes/_authenticated/app/produksi/_data/weight-balance.ts"
 import type { WeightsView } from "@web/routes/_authenticated/app/produksi/_hooks/use-weights.ts"
 import type { ReactElement } from "react"
+import { GlideRadioPills } from "../glide-pills.tsx"
 
 export function WeightsForm(props: { view: WeightsView }): ReactElement {
 	const { view } = props
 	return (
 		<Card>
 			<div className="flex flex-wrap items-center justify-between gap-4 px-5 pt-[18px] pb-3.5">
-				<Segmented
+				<GlideRadioPills
 					label="Pilihan bobot"
+					layoutId="weights-preset-pill"
 					items={view.choices}
 					value={view.choice}
 					onChange={view.choose}
-					className="max-w-full overflow-x-auto [scrollbar-width:none] *:flex-none"
+					className="max-[640px]:grid max-[640px]:grid-cols-2"
 				/>
 				<span className="text-[14px] font-semibold text-text-muted">Total {view.total}</span>
 			</div>

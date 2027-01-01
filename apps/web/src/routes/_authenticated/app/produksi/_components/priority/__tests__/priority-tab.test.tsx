@@ -26,6 +26,7 @@ describe("PriorityTab", { timeout: 20_000 }, () => {
 			setup: () => mockPriority(),
 		})
 		expect(screen.queryByText("Margin per porsi")).toBeNull()
+		expect(screen.getByText(/menu perlu dibuat/)).toBeInTheDocument()
 		await user.click(screen.getByText("31"))
 		expect(screen.getAllByText("Margin per porsi")).toHaveLength(1)
 		await user.click(screen.getByRole("button", { name: /Rice Bowl Ayam/ }))
