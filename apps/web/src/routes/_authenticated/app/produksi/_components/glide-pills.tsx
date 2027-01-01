@@ -56,6 +56,11 @@ export function GlideRadioPills(props: {
 	)
 }
 
+const LINE_TAB = cn(
+	"relative inline-flex h-11 flex-none cursor-pointer items-center gap-1.5 text-[14px] font-semibold text-text-muted outline-none [transition:color_160ms_ease] hover:text-text",
+	"data-[selected]:text-accent data-[focus-visible]:outline-2 data-[focus-visible]:outline-solid data-[focus-visible]:-outline-offset-2 data-[focus-visible]:outline-accent",
+)
+
 export function GlideTabs(props: {
 	label: string
 	layoutId: string
@@ -67,22 +72,28 @@ export function GlideTabs(props: {
 }): ReactElement {
 	return (
 		<Tabs selectedKey={props.value} onSelectionChange={(key) => props.onChange(String(key))}>
-			<TabList
-				aria-label={props.label}
-				className="inline-flex max-w-full flex-wrap items-center gap-0.5 rounded-full bg-surface-3 p-1 max-[640px]:grid max-[640px]:w-full max-[640px]:grid-cols-2 max-[640px]:rounded-2xl"
-			>
-				{props.items.map((item) => (
-					<Tab key={item.id} id={item.id} className={PILL_ITEM}>
-						{item.id === props.value && <GlidePillBackdrop layoutId={props.layoutId} />}
-						<span className="relative z-10 inline-flex items-center gap-1.5">
+			<div className="flex items-center border-b border-border">
+				<TabList
+					aria-label={props.label}
+					className="flex min-w-0 flex-1 gap-6 overflow-x-auto [scrollbar-width:none]"
+				>
+					{props.items.map((item) => (
+						<Tab key={item.id} id={item.id} className={LINE_TAB}>
 							{item.label}
 							{Boolean(item.count) && (
 								<span className="text-[12px] font-semibold text-text-faint">{item.count}</span>
 							)}
-						</span>
-					</Tab>
-				))}
-			</TabList>
+							{item.id === props.value && (
+								<motion.span
+									layoutId={props.layoutId}
+									transition={PILL_SPRING}
+									className="absolute inset-x-0 bottom-0 h-0.5 bg-accent"
+								/>
+							)}
+						</Tab>
+					))}
+				</TabList>
+			</div>
 			<TabPanel
 				key={props.value}
 				id={props.value}
